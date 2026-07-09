@@ -1,1394 +1,818 @@
-﻿<!doctype html>
+﻿<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Billboard Salsa Music Week — Cali</title>
-    <meta property="og:title" content="Billboard Salsa Music Week — Cali" />
-    <meta property="og:description" content="El primer evento de música salsa de Billboard en Colombia. Cali, la capital mundial de la salsa." />
-    <meta property="og:image" content="https://salsamusicweek.billboard.com.co/logos/logonegro.png" />
-    <meta property="og:url" content="https://salsamusicweek.billboard.com.co" />
-    <meta property="og:type" content="website" />
-    <link rel="icon" type="image/png" href="logos/logonegro.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=13" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.css"
-    />
-  </head>
-  <body>
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-ring" id="cursor-ring"></div>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billboard Salsa Music Week 2026 · Cali, Colombia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Broadway&family=Montserrat:wght@300;400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-    <!-- ═══════════════════════════════ INVITACIÓN QWILR ═══════════════════════════════ -->
-    <script>
-      if (!new URLSearchParams(window.location.search).has('invitacion')) {
-        document.write('<style>#invitacion-wrapper{display:none!important}</style>');
-      }
-    </script>
-    <div id="invitacion-wrapper">
-
-      <!-- SECCIÓN 1: ENCABEZADO -->
-      <section class="inv-section inv-header">
-        <video class="inv-video-bg" id="inv-video" autoplay muted loop playsinline>
-          <source src="fondos/video.mp4" type="video/mp4">
-        </video>
-        <script>
-          var v = document.getElementById('inv-video');
-          v.addEventListener('loadedmetadata', function(){ v.currentTime = 1; });
-          v.play();
-        </script>
-        <div class="inv-overlay"></div>
-        <div class="inv-inner inv-header-inner">
-          <img src="logos/nuevo_logo.png" alt="Salsa Music Week" class="inv-logo">
-        </div>
-      </section>
-
-      <!-- SECCIÓN 2: CARTA -->
-      <section class="inv-section inv-carta" style="background-image: url('fondos/salsa_week_1.png');">
-        <div class="inv-overlay"></div>
-        <div class="inv-inner">
-          <p class="inv-body">
-            En nombre de <strong>BILLBOARD SALSA WEEK</strong>, tenemos el honor de invitarle a participar en la primera edición de este encuentro internacional, que se realizará en Cali, Colombia —capital mundial de la salsa— del <strong>15 al 19 de septiembre de 2026</strong>.
-          </p>
-          <p class="inv-body">
-            Durante cinco días, <strong>BILLBOARD SALSA WEEK</strong> reunirá a artistas, músicos, bailarines, productores, compositores, medios e industria cultural alrededor de conferencias, paneles, showcases, networking y grandes espectáculos en vivo enfocados en el futuro global de la salsa.
-          </p>
-          <p class="inv-body">
-            Por su importante trayectoria, consideramos que su presencia sería fundamental dentro de esta conversación y celebración histórica.
-          </p>
-          <p class="inv-body">
-            Adjuntamos la presentación y agenda preliminar del evento, y esperamos poder conversar con usted o con su equipo para ampliar la información y avanzar en su participación.
-          </p>
-        </div>
-      </section>
-
-      <!-- SECCIÓN 3: PRÓXIMOS PASOS -->
-      <section class="inv-section inv-pasos" style="background-image: url('fondos/fondo bateria.png');">
-        <div class="inv-overlay"></div>
-        <div class="inv-inner">
-          <h2 class="inv-pasos-titulo">Próximos pasos</h2>
-          <p class="inv-body">
-            Si lo consideran conveniente, nos gustaría proponer una reunión breve durante esta semana para presentarles el proyecto completo, resolver inquietudes y definir conjuntamente el mejor camino para su posible participación dentro de <strong>BILLBOARD SALSA WEEK</strong>.
-          </p>
-          <p class="inv-body">
-            Quedamos muy atentos a sus comentarios y disponibilidad.
-          </p>
-          <p class="inv-body">Reciban un cordial saludo.</p>
-          <div class="inv-scroll-hint">
-            <span>Conoce el evento</span>
-            <div class="inv-arrow">↓</div>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand-lockup">
+      <img src="images/logo-horizontal.webp" alt="Billboard · Salsa Music Week" class="nav-logo-img">
+    </a>
+    <nav class="nav-links">
+      <a href="#top">Inicio</a>
+      <div class="nav-item-dropdown">
+        <a href="#agenda" class="nav-dropdown-trigger">
+          Agenda
+          <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-menu-inner">
+            <a href="#agenda-mie" data-agenda-day="mie">Miércoles 16</a>
+            <a href="#agenda-jue" data-agenda-day="jue">Jueves 17</a>
+            <a href="#agenda-vie" data-agenda-day="vie">Viernes 18</a>
+            <a href="#agenda-sab" data-agenda-day="sab">Sábado 19</a>
           </div>
         </div>
-      </section>
-
-    </div>
-    <!-- /INVITACIÓN QWILR -->
-
-    <!-- NAV -->
-    <nav id="main-nav">
-      <div class="nav-logo">Salsa Music Week × Billboard</div>
-      <ul class="nav-links">
-        <li><a href="#porque">Billboard</a></li>
-        <li><a href="#que-es">El Evento</a></li>
-        <li><a href="#actividades">Actividades</a></li>
-        <li><a href="#schedule">Agenda</a></li>
-        <li><a href="#aliados">Aliados</a></li>
-        <li><a href="#cta">Únete</a></li>
-      </ul>
+      </div>
+      <div class="nav-item-dropdown">
+        <a href="evento.html" class="nav-dropdown-trigger">
+          El Evento
+          <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-menu-inner">
+            <a href="evento.html#evento-info">Sobre el evento</a>
+            <a href="evento.html#sedes">Sedes</a>
+          </div>
+        </div>
+      </div>
+      <a href="#entradas">Entradas</a>
+      <a href="patrocinadores.html">Patrocinadores</a>
     </nav>
-
-    <!-- SLIDE DOTS -->
-    <div class="slide-counter" id="slide-counter">
-      <div class="dot active" data-target="hero"></div>
-      <div class="dot" data-target="porque"></div>
-      <div class="dot" data-target="que-es"></div>
-      <div class="dot" data-target="actividades"></div>
-      <div class="dot" data-target="schedule"></div>
-      <div class="dot" data-target="ponentes"></div>
-      <div class="dot" data-target="aliados"></div>
-      <div class="dot" data-target="cta"></div>
-    </div>
-  
-    <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
-    <section id="hero">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;Fondos%20Presentaciones/Fondo%20Portada.png&quot;);
-        "
-      ></div>
-      <div class="bg-overlay overlay-center"></div>
-      <div class="bg-overlay overlay-dark-full"></div>
-
-      <div class="section-inner">
-        <div class="hero-eyebrow">
-          <img
-            src="logos/Logo Billboard Presenta.png"
-            alt="Billboard Colombia Presenta"
-            class="hero-eyebrow-logo"
-          />
-        </div>
-        <img
-          src="logos/Logo Salsa Week.png"
-          alt="Salsa Music Week"
-          class="hero-logo-img"
-        />
-        <div class="hero-sub">CALI 2026</div>
-        <div class="hero-date">
-          <div class="hero-date-item">
-            <div class="hero-date-num">15</div>
-            <div class="hero-date-label">Sept</div>
-          </div>
-          <div class="hero-sep"></div>
-          <div class="hero-date-item">
-            <div class="hero-date-num">AL</div>
-            <div class="hero-date-label">&nbsp;</div>
-          </div>
-          <div class="hero-sep"></div>
-          <div class="hero-date-item">
-            <div class="hero-date-num">19</div>
-            <div class="hero-date-label">Sept</div>
-          </div>
-          <div class="hero-sep"></div>
-          <div class="hero-date-item">
-            <div class="hero-date-num">CALI</div>
-            <div class="hero-date-label">Colombia</div>
-          </div>
-        </div>
-      </div>
-      <!-- <div class="scroll-hint">
-        <span>Scroll</span>
-        <div class="scroll-line"></div>
-      </div> -->
-    </section>
-
-    <!-- ═══════════════════════════════ ¿POR QUÉ BILLBOARD? ═══════════════════════════════ -->
-    <section id="porque">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;Fondos%20Presentaciones/Porque%20billboard.png&quot;);
-          filter: brightness(0.55);
-        "
-      ></div>
-      <div class="bg-overlay overlay-dark-left"></div>
-      <div class="section-label">01 / Por qué Billboard</div>
-
-      <div class="section-inner porque-inner">
-        <!-- Centered header with logo -->
-        <div class="porque-header">
-          <img
-            src="logos/Logo%20Billboard%20Presenta.png"
-            class="billboard-hero-logo reveal reveal-delay-1"
-            alt="Billboard Colombia Presenta"
-          />
-        </div>
-
-        <!-- Decorative separator with logo -->
-        <div class="porque-divider reveal reveal-delay-3">
-          <img
-            src="logos/separador-linea-con-logo-billboard.png"
-            class="pd-img"
-            alt=""
-            aria-hidden="true"
-          />
-        </div>
-
-        <!-- 4 stat cards -->
-        <div class="porque-stats">
-          <div class="pstat-card reveal reveal-delay-1">
-            <div class="pstat-num">130<span class="pstat-sup">+</span></div>
-            <div class="pstat-label">Años de Trayectoria</div>
-            <div class="pstat-desc">
-              Desde 1894, la voz más influyente de la industria musical global.
-            </div>
-          </div>
-          <div class="pstat-card reveal reveal-delay-2">
-            <div class="pstat-num">180<span class="pstat-sup">+</span></div>
-            <div class="pstat-label">Países con Presencia</div>
-            <div class="pstat-desc">
-              Red internacional con influencia en todos los grandes mercados del
-              mundo.
-            </div>
-          </div>
-          <div class="pstat-card reveal reveal-delay-3">
-            <div class="pstat-num"><span class="pstat-hash">#</span>1</div>
-            <div class="pstat-label">Medio Musical Global</div>
-            <div class="pstat-desc">
-              El referente más influyente para artistas, sellos e industria
-              musical.
-            </div>
-          </div>
-          <div class="pstat-card reveal reveal-delay-4">
-            <div class="pstat-num">1<span class="pstat-sup">ª</span></div>
-            <div class="pstat-label">Billboard en Colombia</div>
-            <div class="pstat-desc">
-              Puente entre la salsa y el mundo: proyectando el género a nuevos
-              escenarios.
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════ QUÉ ES ═══════════════════════════════ -->
-    <section id="que-es">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(fondos/Salsa_week_1.png);
-          filter: brightness(0.45);
-        "
-      ></div>
-      <div class="bg-overlay" style="background: rgba(7,3,10,0.55)"></div>
-      <div class="que-es-corona"></div>
-      <div class="section-label">02 / Qué es</div>
-
-      <div class="section-inner que-es-inner">
-        <!-- Eyebrow -->
-        <div class="qe-eyebrow reveal">
-          <span>Primera Edición</span>
-          <span class="qe-dot">◆</span>
-          <span>Cali 2026</span>
-        </div>
-
-        <!-- Hero title block -->
-        <div class="qe-headline reveal reveal-delay-1">
-          <img
-            src="logos/Logo Billboard Presenta.png"
-            alt="Billboard Colombia Presenta"
-            class="qeh-billboard-logo"
-          />
-          <img
-            src="logos/Logo Salsa Week.png"
-            alt="Salsa Music Week"
-            class="qeh-logo-img"
-          />
-        </div>
-
-        <!-- Narrative -->
-        <div class="qe-narrative reveal reveal-delay-2">
-          <div class="qe-hook">
-            <div class="qe-hook-line">La salsa no es solamente música.</div>
-            <div class="qe-hook-big">La salsa es un universo.</div>
-          </div>
-
-          <div class="qe-body">
-            Un universo compuesto por <strong>estrellas</strong> que brillan
-            desde hace décadas y por constelaciones enteras formadas por
-            <strong>cantantes, músicos, compositores, productores, bailarines,
-            instrumentos, disqueras, emisoras, escenarios</strong> y
-            generaciones completas que han mantenido vivo este movimiento
-            cultural alrededor del mundo.
-          </div>
-
-          <div class="qe-galaxias">
-            <div class="qe-galaxias-title-wrap">
-              <div class="qe-galaxias-rule"></div>
-              <div class="qe-galaxias-title">Galaxias</div>
-              <div class="qe-galaxias-rule"></div>
-            </div>
-            <div class="qe-galaxias-grid">
-              <div class="qe-galaxia-tag">Cantantes</div>
-              <div class="qe-galaxia-tag">Orquestas</div>
-              <div class="qe-galaxia-tag">Instrumento</div>
-              <div class="qe-galaxia-tag">Compositores</div>
-              <div class="qe-galaxia-tag">Productores</div>
-              <div class="qe-galaxia-tag">DJs</div>
-              <div class="qe-galaxia-tag">Podcast</div>
-              <div class="qe-galaxia-tag">Baile</div>
-              <div class="qe-galaxia-tag">Venues</div>
-              <div class="qe-galaxia-tag">Disqueras</div>
-              <div class="qe-galaxia-tag">Radio</div>
-              <div class="qe-galaxia-tag">Academia</div>
-              <div class="qe-galaxia-tag">Redes Sociales</div>
-              <div class="qe-galaxia-tag">Stream</div>
-            </div>
-          </div>
-
-          <div class="qe-body qe-body--highlight">
-            Durante años, ese universo ha estado disperso entre países, ciudades
-            y escenarios.
-          </div>
-          
-          <div class="qe-callout">
-            Ahora, por primera vez, <strong>Billboard Colombia</strong> logra
-            alinearlo.
-          </div>
-
-          <div class="qe-date-block">
-            <div class="qe-date-range">15–19</div>
-            <div class="qe-date-divider"></div>
-            <div class="qe-date-details">
-              <div class="qe-date-month">Septiembre · 2026</div>
-              <div class="qe-date-city">Cali, Colombia</div>
-              <div class="qe-date-desc">
-                El punto donde convergerán todas las galaxias de la salsa en una
-                sola semana histórica de cultura, industria, networking,
-                conciertos y experiencias.
-              </div>
-            </div>
-          </div>
-
-          <div class="qe-finale">
-            <div class="qe-finale-pre">Así nace el</div>
-            <div class="qe-finale-big">Billboard Salsa Music Week</div>
-            <div class="qe-finale-crown">
-              El evento de salsa más grande del mundo.
-            </div>
-          </div>
-        </div>
-
-        <!-- Three pillars -->
-        <div class="qe-pillars reveal reveal-delay-3">
-          <div class="qe-pillar">
-            <div class="qep-label">Capital Mundial</div>
-            <p class="qep-desc">
-              Cali, epicentro global de la salsa durante cinco días únicos e
-              irrepetibles
-            </p>
-          </div>
-          <div class="qe-pillar qe-pillar--hero">
-            <div class="qep-label">Estilo Billboard</div>
-            <p class="qep-desc">
-              La marca musical más influyente del planeta, por primera vez en
-              Colombia
-            </p>
-          </div>
-          <div class="qe-pillar">
-            <div class="qep-label">Global</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════ ACTIVIDADES ═══════════════════════════════ -->
-    <section id="actividades">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;fondos/actividades.png&quot;);
-          filter: brightness(0.55);
-        "
-      ></div>
-      <div class="bg-overlay" style="background: rgba(10, 5, 5, 0.25)"></div>
-      <div class="section-label">03 / Actividades</div>
-
-      <div
-        class="section-inner"
-        style="padding-top: 140px; padding-bottom: 100px"
-      >
-        <div class="reveal">
-          <div class="eyebrow">Toda la Semana</div>
-          <h2>ACTIVIDADES<br /><span class="outline">& EXPERIENCIAS</span></h2>
-        </div>
-
-        <div class="activities-grid reveal reveal-delay-2">
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <rect x="9" y="2" width="6" height="11" rx="3" />
-                <path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8" /></svg
-            ></span>
-            <div class="activity-name">Conferencias & Paneles</div>
-            <div class="activity-desc">
-              Debates de industria con los mayores líderes de la música.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M9 18V5l12-2v13" />
-                <circle cx="6" cy="18" r="3" />
-                <circle cx="18" cy="16" r="3" /></svg
-            ></span>
-            <div class="activity-name">Making the Hit Live</div>
-            <div class="activity-desc">
-              Producción musical en vivo frente al público.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <circle cx="18" cy="5" r="3" />
-                <circle cx="6" cy="12" r="3" />
-                <circle cx="18" cy="19" r="3" />
-                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
-                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" /></svg
-            ></span>
-            <div class="activity-name">Networking</div>
-            <div class="activity-desc">
-              Conexiones que mueven la industria musical global.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <polygon
-                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
-                /></svg
-            ></span>
-            <div class="activity-name">Showcases</div>
-            <div class="activity-desc">
-              Presentaciones de nuevos talentos y artistas consagrados.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path
-                  d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3z"
-                /></svg
-            ></span>
-            <div class="activity-name">Calle del Sabor</div>
-            <div class="activity-desc">
-              La cultura caleña desbordada en música, sabor y tradición.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-                <path
-                  d="M4 22h16M9 22v-4M15 22v-4M12 18a4 4 0 0 1-4-4V4h8v10a4 4 0 0 1-4 4z"
-                /></svg
-            ></span>
-            <div class="activity-name">Hall de la Fama</div>
-            <div class="activity-desc">
-              Reconocimiento a los íconos que hicieron historia.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path
-                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
-                />
-                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
-                <line x1="12" y1="22.08" x2="12" y2="12" /></svg
-            ></span>
-            <div class="activity-name">Salsa es Baile</div>
-            <div class="activity-desc">
-              Un tributo en vivo al ritmo que une generaciones.
-            </div>
-          </div>
-          <div class="activity-item">
-            <span class="activity-icon"
-              ><svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path
-                  d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"
-                />
-                <path d="M13 5v2M13 17v2M13 11v2" /></svg
-            ></span>
-            <div class="activity-name">Billboard concierto</div>
-            <div class="activity-desc">
-              Gran concierto de cierre con las estrellas de la salsa.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════ SCHEDULE ═══════════════════════════════ -->
-    <section id="schedule">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;fondos/fondo%20piano.png&quot;);
-          filter: brightness(0.45);
-        "
-      ></div>
-      <div class="bg-overlay" style="background: rgba(10, 5, 5, 0.3)"></div>
-      <div class="section-label">06 / Agenda</div>
-
-      <div
-        class="section-inner"
-        style="padding-top: 140px; padding-bottom: 100px"
-      >
-        <div class="reveal">
-          <div class="eyebrow">Septiembre 2026</div>
-          <h2>AGENDA</h2>
-        </div>
-
-        <div class="schedule-scroll-wrap reveal reveal-delay-2">
-          <div class="schedule-scroll">
-            <div class="week-tracks">
-              <!-- ── MARTES 15 ── -->
-              <div class="day-track day-weekend">
-                <div class="day-head">
-                  <div class="day-ghost">15</div>
-                  <div class="day-label-wrap">
-                    <span class="day-weekday">Martes</span>
-                    <span class="day-date-num">15</span>
-                    <span class="day-month">Septiembre</span>
-                  </div>
-                </div>
-                <div class="day-events">
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Inscripción</span>
-                  </div>
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Hall de la Fama</span>
-                  </div>
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Muestra Comercial</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">7:00 pm</span
-                    ><span class="ev-name">Cóctel de Bienvenida</span>
-                  </div>
-                  <div class="ev ev-concert">
-                    <span class="ev-time">8:00 – 10:30</span
-                    ><span class="ev-name">Dance Salsa Show</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">6:00pm – 1:00am</span
-                    ><span class="ev-name">Calle del Sabor</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- ── MIÉRCOLES 16 ── -->
-              <div class="day-track">
-                <div class="day-head">
-                  <div class="day-ghost">16</div>
-                  <div class="day-label-wrap">
-                    <span class="day-weekday">Miércoles</span>
-                    <span class="day-date-num">16</span>
-                    <span class="day-month">Septiembre</span>
-                  </div>
-                </div>
-                <div class="day-events">
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Hall de la Fama</span>
-                  </div>
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Muestra Comercial</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">8:30</span
-                    ><span class="ev-name">Check-in</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">9:00</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">10:10</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">11:10</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">12:00</span
-                    ><span class="ev-name">Break</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">1:00</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">2:10</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">3:10</span
-                    ><span class="ev-name">Panel</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">4:10</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev ev-show">
-                    <span class="ev-time">6:00 – 8:30</span
-                    ><span class="ev-name">Showcases</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">6:00pm – 1:00am</span
-                    ><span class="ev-name">Calle del Sabor</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- ── JUEVES 17 ── -->
-              <div class="day-track">
-                <div class="day-head">
-                  <div class="day-ghost">17</div>
-                  <div class="day-label-wrap">
-                    <span class="day-weekday">Jueves</span>
-                    <span class="day-date-num">17</span>
-                    <span class="day-month">Septiembre</span>
-                  </div>
-                </div>
-                <div class="day-events">
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Hall de la Fama</span>
-                  </div>
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Muestra Comercial</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">8:30</span
-                    ><span class="ev-name">Check-in</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">9:00</span
-                    ><span class="ev-name">Taller</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">10:10</span
-                    ><span class="ev-name">Taller</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">11:10</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">12:00</span
-                    ><span class="ev-name">Break</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">1:00</span
-                    ><span class="ev-name">Taller</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">2:10</span
-                    ><span class="ev-name">Conversatorio</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">3:10</span
-                    ><span class="ev-name">Networking</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">4:10</span
-                    ><span class="ev-name">Networking</span>
-                  </div>
-                  <div class="ev ev-show">
-                    <span class="ev-time">6:00 – 8:30</span
-                    ><span class="ev-name">Showcases</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">6:00pm – 1:00am</span
-                    ><span class="ev-name">Calle del Sabor</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- ── VIERNES 18 ── -->
-              <div class="day-track">
-                <div class="day-head">
-                  <div class="day-ghost">18</div>
-                  <div class="day-label-wrap">
-                    <span class="day-weekday">Viernes</span>
-                    <span class="day-date-num">18</span>
-                    <span class="day-month">Septiembre</span>
-                  </div>
-                </div>
-                <div class="day-events">
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Hall de la Fama</span>
-                  </div>
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Muestra Comercial</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">8:30</span
-                    ><span class="ev-name">Check-in</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">9:00</span
-                    ><span class="ev-name">Conferencia</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">10:10</span
-                    ><span class="ev-name">Panel</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">11:10</span
-                    ><span class="ev-name">Conferencia</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">12:00</span
-                    ><span class="ev-name">Break</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">1:00</span
-                    ><span class="ev-name">Making the Hit</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">3:10</span
-                    ><span class="ev-name">Conferencia</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">4:10</span
-                    ><span class="ev-name">Panel</span>
-                  </div>
-                  <div class="ev ev-show">
-                    <span class="ev-time">6:00 – 8:30</span
-                    ><span class="ev-name">Showcases</span>
-                  </div>
-                  <div class="ev">
-                    <span class="ev-time">6:00pm – 1:00am</span
-                    ><span class="ev-name">Calle del Sabor</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- ── SÁBADO 19 ── -->
-              <div class="day-track day-weekend">
-                <div class="day-head">
-                  <div class="day-ghost">19</div>
-                  <div class="day-label-wrap">
-                    <span class="day-weekday">Sábado</span>
-                    <span class="day-date-num">19</span>
-                    <span class="day-month">Septiembre</span>
-                  </div>
-                </div>
-                <div class="day-events">
-                  <div class="ev ev-gold">
-                    <span class="ev-time">ALL DAY</span
-                    ><span class="ev-name">Muestra Comercial</span>
-                  </div>
-                  <div class="ev ev-meta">
-                    <span class="ev-time">8:30</span
-                    ><span class="ev-name">Check-in</span>
-                  </div>
-                  <div class="ev ev-concert">
-                    <span class="ev-time">7:00 – 11:30</span
-                    ><span class="ev-name">Salsa es Bailable</span>
-                  </div>
-                  <div class="ev ev-concert">
-                    <span class="ev-time">6:00pm – 3:00am</span
-                    ><span class="ev-name">Billboard Concierto</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="schedule-fade-right" aria-hidden="true"></div>
-          <div class="schedule-swipe-hint" aria-hidden="true">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-            <span>desliza</span>
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════ PONENTES ═══════════════════════════════ -->
-    <section id="ponentes">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;fondos/fondo%20piano.png&quot;);
-          filter: brightness(0.9);
-        "
-      ></div>
-      <div class="bg-overlay overlay-dark-left"></div>
-      <div class="ponentes-corona"></div>
-      <div class="section-label">05 / Ponentes</div>
-
-      <div class="section-inner ponentes-inner">
-        <!-- Left: heading + stats -->
-        <div class="ponentes-left">
-          <div class="eyebrow reveal">Voces de la Industria</div>
-          <h2 class="reveal reveal-delay-1">
-            <!-- PONENTES<br /><span class="outline"> ÉLITE</span> -->
-            SPEAKERS</span>
-          </h2>
-          <div class="gold-divider reveal reveal-delay-2"></div>
-          <p class="body-text reveal reveal-delay-3">
-            Los mejores actores del ecosistema de la salsa: desde las leyendas
-            del género hasta los nuevos constructores de la industria global.
-          </p>
-          <div class="ponentes-stat-row reveal reveal-delay-4">
-            <div class="ponentes-stat">
-              <span class="ponentes-stat-num" data-count="50" data-suffix="+"
-                >50+</span
-              >
-              <span class="ponentes-stat-label">Ponentes</span>
-            </div>
-            <div class="ponentes-stat-divider"></div>
-            <div class="ponentes-stat">
-              <span class="ponentes-stat-num" data-count="5" data-suffix=""
-                >5</span
-              >
-              <span class="ponentes-stat-label">Días</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: category cards -->
-        <div class="ponentes-cards">
-          <div class="ponente-card reveal reveal-delay-1">
-            <div class="ponente-card-num">01</div>
-            <div class="ponente-card-ghost">ARTISTAS</div>
-            <div class="ponente-card-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <rect x="9" y="2" width="6" height="11" rx="3" />
-                <path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8" />
-              </svg>
-            </div>
-            <div class="ponente-card-body">
-              <div class="ponente-card-name">Artistas</div>
-              <div class="ponente-card-desc">
-                Intérpretes que definen el género
-              </div>
-            </div>
-            <div class="ponente-card-glow"></div>
-          </div>
-
-          <div class="ponente-card reveal reveal-delay-2">
-            <div class="ponente-card-num">02</div>
-            <div class="ponente-card-ghost">INDUSTRIA</div>
-            <div class="ponente-card-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <line x1="18" y1="20" x2="18" y2="10" />
-                <line x1="12" y1="20" x2="12" y2="4" />
-                <line x1="6" y1="20" x2="6" y2="14" />
-              </svg>
-            </div>
-            <div class="ponente-card-body">
-              <div class="ponente-card-name">Industria</div>
-              <div class="ponente-card-desc">
-                Líderes que mueven el mercado global
-              </div>
-            </div>
-            <div class="ponente-card-glow"></div>
-          </div>
-
-          <div class="ponente-card reveal reveal-delay-2">
-            <div class="ponente-card-num">03</div>
-            <div class="ponente-card-ghost">PRODUCTORES</div>
-            <div class="ponente-card-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
-                <path
-                  d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"
-                />
-              </svg>
-            </div>
-            <div class="ponente-card-body">
-              <div class="ponente-card-name">Productores</div>
-              <div class="ponente-card-desc">Arquitectos del sonido salsa</div>
-            </div>
-            <div class="ponente-card-glow"></div>
-          </div>
-
-          <div class="ponente-card reveal reveal-delay-3">
-            <div class="ponente-card-num">04</div>
-            <div class="ponente-card-ghost">EMPRESARIOS</div>
-            <div class="ponente-card-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <rect x="2" y="7" width="20" height="14" rx="2" />
-                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-              </svg>
-            </div>
-            <div class="ponente-card-body">
-              <div class="ponente-card-name">Empresarios</div>
-              <div class="ponente-card-desc">
-                Visionarios que construyen el futuro
-              </div>
-            </div>
-            <div class="ponente-card-glow"></div>
-          </div>
-
-          <div class="ponente-card reveal reveal-delay-3">
-            <div class="ponente-card-num">05</div>
-            <div class="ponente-card-ghost">BAILARINES</div>
-            <div class="ponente-card-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M9 18V5l12-2v13" />
-                <circle cx="6" cy="18" r="3" />
-                <circle cx="18" cy="16" r="3" />
-              </svg>
-            </div>
-            <div class="ponente-card-body">
-              <div class="ponente-card-name">Bailarines</div>
-              <div class="ponente-card-desc">
-                El cuerpo como lenguaje universal
-              </div>
-            </div>
-            <div class="ponente-card-glow"></div>
-          </div>
-
-          <div class="ponente-card reveal reveal-delay-4">
-            <div class="ponente-card-num">06</div>
-            <div class="ponente-card-ghost">COMPOSITORES</div>
-            <div class="ponente-card-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path
-                  d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
-                />
-                <path
-                  d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
-                />
-              </svg>
-            </div>
-            <div class="ponente-card-body">
-              <div class="ponente-card-name">Compositores</div>
-              <div class="ponente-card-desc">
-                Las almas que crean la melodía
-              </div>
-            </div>
-            <div class="ponente-card-glow"></div>
-          </div>
-
-          <div class="ponente-row-center">
-            <div class="ponente-card ponente-card--center reveal reveal-delay-4">
-              <div class="ponente-card-num">07</div>
-              <div class="ponente-card-ghost">DJ'S</div>
-              <div class="ponente-card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
-                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/>
-                  <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
-                </svg>
-              </div>
-              <div class="ponente-card-body">
-                <div class="ponente-card-name">DJ's y DJ's Band</div>
-                <div class="ponente-card-desc">
-                  Creadores de experiencias a través del sonido
-                </div>
-              </div>
-              <div class="ponente-card-glow"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════ ALIADOS ═══════════════════════════════ -->
-    <section id="aliados">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;fondos/fondo%20discoteca.png&quot;);
-          filter: brightness(0.5);
-        "
-      ></div>
-      <div class="bg-overlay" style="background: rgba(10, 5, 5, 0.25)"></div>
-      <div class="section-label">04 / Aliados</div>
-
-      <div
-        class="section-inner partners-section"
-        style="padding-top: 140px; padding-bottom: 100px"
-      >
-        <div class="reveal">
-          <div class="eyebrow" style="justify-content: center">
-            Industria Musical Global
-          </div>
-          <h2>NUESTROS <span class="outline">ALIADOS</span></h2>
-          <p
-            style="
-              margin-top: 24px;
-              font-size: 18px;
-              color: rgba(245, 237, 216, 0.5);
-              max-width: 560px;
-              margin-left: auto;
-              margin-right: auto;
-              line-height: 1.75;
-            "
-          >
-            Las plataformas y sellos que impulsan la salsa al mundo entero,
-            unidos en Cali para esta semana histórica.
-          </p>
-        </div>
-
-        <div class="partners-grid reveal reveal-delay-2">
-          <div class="partner-wrap">
-            <div class="partner-item" style="background:#000">
-              <img src="logos/Villalon.png" alt="Villalón" style="inset:auto;width:92%;height:92%;top:50%;left:50%;transform:translate(-50%,-50%);object-fit:contain;" />
-            </div>
-            <span class="partner-name">Villalón</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/decibeles.net.png" alt="Decibeles" />
-            </div>
-            <span class="partner-name">Decibeles</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img
-                src="logos/universal%20music.jpg"
-                alt="Universal Music Group"
-              />
-            </div>
-            <span class="partner-name">Universal Music</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/spotify.webp" alt="Spotify" />
-            </div>
-            <span class="partner-name">Spotify</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img
-                src="logos/SME-logo-on-black-background.jpg"
-                alt="Sony Music"
-              />
-            </div>
-            <span class="partner-name">Sony Music</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img
-                src="logos/Apple-Music-Top-Songs-2022.webp"
-                alt="Apple Music"
-              />
-            </div>
-            <span class="partner-name">Apple Music</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/amazon%20music.jpg" alt="Amazon Music" />
-            </div>
-            <span class="partner-name">Amazon Music</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/tiktok.avif" alt="TikTok" />
-            </div>
-            <span class="partner-name">TikTok</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img
-                src="logos/65547d638aac8_deezer.android.app.png"
-                alt="Deezer"
-              />
-            </div>
-            <span class="partner-name">Deezer</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/Virgin_Music.jpg" alt="Virgin Music" />
-            </div>
-            <span class="partner-name">Virgin Music</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/claro%20musica.png" alt="Claro Música" />
-            </div>
-            <span class="partner-name">Claro Música</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/ONErpm-logo.jpeg" alt="ONErpm" />
-            </div>
-            <span class="partner-name">ONErpm</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/codiscos.jpg" alt="Codiscos" />
-            </div>
-            <span class="partner-name">Codiscos</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/ocesa.webp" alt="OCESA" />
-            </div>
-            <span class="partner-name">OCESA</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img
-                src="logos/d1e11e70ba9497a332a03630ad6a5b83_fgraphic.png"
-                alt="YouTube Music"
-              />
-            </div>
-            <span class="partner-name">YouTube Music</span>
-          </div>
-          <div class="partner-wrap">
-            <div class="partner-item">
-              <img src="logos/los_40.jpg" alt="Los 40" />
-            </div>
-            <span class="partner-name">Los 40</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════ CTA ═══════════════════════════════ -->
-    <section id="cta">
-      <div
-        class="bg-img"
-        style="
-          background-image: url(&quot;fondos/fondo%20bateria.png&quot;);
-          filter: brightness(0.55);
-        "
-      ></div>
-      <div class="bg-overlay overlay-center"></div>
-      <div class="bg-overlay overlay-dark-full"></div>
-
-      <div class="section-inner" style="text-align: center">
-        <div class="eyebrow reveal" style="justify-content: center">
-          Septiembre 15 – 19, 2026 · Cali, Colombia
-        </div>
-        <div class="cta-title reveal reveal-delay-1">
-          ¡ÚNETE A<br />ESTA<br /><span style="color: var(--gold)"
-            >CELEBRACIÓN!</span
-          >
-        </div>
-        <div class="cta-sub reveal reveal-delay-2">
-          El mundo de la salsa te espera
-        </div>
-        <!-- <div class="reveal reveal-delay-3">
-          <a class="cta-btn" href="#">SOLICITAR INFORMACIÓN</a>
-        </div> -->
-
-        <div
-          style="
-            margin-top: 80px;
-            padding-top: 40px;
-            border-top: 1px solid var(--border);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 32px;
-          "
-          class="reveal reveal-delay-4"
-        >
-          <div
-            style="
-              font-size: 13px;
-              letter-spacing: 2px;
-              color: rgba(245, 237, 216, 0.5);
-              text-transform: uppercase;
-            "
-          >
-            Un evento de
-          </div>
-          <img
-            src="logos/Logo_Billboard.png"
-            alt="Billboard"
-            style="height: 28px; object-fit: contain;"
-          />
-          
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ STICKY TICKET WIDGET ═══ -->
-    <div class="tw-widget" id="twWidget">
-      <div class="tw-panel" id="twPanel" aria-hidden="true">
-        <div class="tw-panel-inner">
-          <button class="tw-close" id="twClose" aria-label="Cerrar">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-            >
-              <line x1="18" y1="6" x2="6" y2="18" />
-              <line x1="6" y1="6" x2="18" y2="18" />
-            </svg>
-          </button>
-          <div class="tw-eyebrow">
-            <img
-              src="logos/Logo Billboard Presenta.png"
-              alt="Billboard Colombia Presenta"
-              class="tw-billboard-logo"
-            />
-          </div>
-          <div class="tw-title">CONSEGUIR<br /><span>ENTRADAS</span></div>
-          <div class="tw-divider-line"></div>
-          <div class="tw-meta">
-            <div class="tw-meta-item">
-              <div class="tw-meta-val">Prox</div>
-              <div class="tw-meta-key">pRoximamente</div>
-            </div>
-            <div class="tw-meta-sep"></div>
-            <div class="tw-meta-item">
-              <div class="tw-meta-val">CALI</div>
-              <div class="tw-meta-key">Colombia</div>
-            </div>
-          </div>
-          <a
-            href="#tickets"
-            class="tw-cta-btn"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>OBTENER ENTRADAS</span>
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </div>
-      <button
-        class="tw-tab"
-        id="twTab"
-        aria-label="Conseguir entradas"
-        aria-expanded="false"
-      >
-        <span class="tw-tab-dot"></span>
-        <svg
-          class="tw-tab-icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke-width="1.4"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path
-            d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"
-          />
-          <path d="M13 5v2M13 17v2M13 11v2" />
-        </svg>
-        <span class="tw-tab-label">ENTRADAS</span>
+    <div class="nav-right">
+      <a href="#entradas" class="nav-cta">Comprar entradas</a>
+      <button class="nav-burger" id="burgerBtn" aria-label="Menú">
+        <span></span><span></span><span></span>
       </button>
     </div>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="#top">Inicio</a>
+    <div class="nav-mobile-group">
+      <a href="#agenda">Agenda</a>
+      <div class="nav-mobile-sublist">
+        <a href="#agenda-mie" data-agenda-day="mie">Miércoles 16</a>
+        <a href="#agenda-jue" data-agenda-day="jue">Jueves 17</a>
+        <a href="#agenda-vie" data-agenda-day="vie">Viernes 18</a>
+        <a href="#agenda-sab" data-agenda-day="sab">Sábado 19</a>
+      </div>
+    </div>
+    <div class="nav-mobile-group">
+      <a href="evento.html#evento-info">Sobre el evento</a>
+      <div class="nav-mobile-sublist">
+        <a href="evento.html#sedes">Sedes</a>
+      </div>
+    </div>
+    <a href="#cierre">Concierto de Cierre</a>
+    <a href="#entradas">Entradas</a>
+    <a href="patrocinadores.html">Patrocinadores</a>
+  </div>
+</header>
 
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="main.js?v=11"></script>
-  </body>
+<section class="hero" id="top">
+  <div class="hero-media"><img src="images/pareja-salsa-degradado.webp" alt="Bailarines de salsa en acción"></div>
+  <div class="hero-inner">
+    <img src="images/logo-grande.webp" alt="Billboard presenta Salsa Music Week" class="hero-logo-img">
+    <div class="hero-dates">15 – 19 de septiembre · Cali, Colombia</div>
+    <p class="hero-tagline"><b>Por primera vez en la historia</b>, Cali —la capital mundial de la salsa— celebrará todo su legado en <b>el evento más importante del género</b>.</p>
+    <div class="hero-closing-badge">
+      <span class="dot"></span>
+      <span>Cierra con <b>Súper Concierto</b> · Estadio Pascual Guerrero · 40.000 personas</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="#entradas" class="btn-primary">Comprar entradas</a>
+      <a href="#agenda" class="btn-ghost">Ver agenda</a>
+    </div>
+    <div class="countdown" id="countdown">
+      <div class="cd-item"><div class="cd-num" id="cd-days">--</div><div class="cd-label">Días</div></div>
+      <div class="cd-item"><div class="cd-num" id="cd-hours">--</div><div class="cd-label">Horas</div></div>
+      <div class="cd-item"><div class="cd-num" id="cd-mins">--</div><div class="cd-label">Min</div></div>
+      <div class="cd-item"><div class="cd-num" id="cd-secs">--</div><div class="cd-label">Seg</div></div>
+    </div>
+    <div class="hero-pills">
+      <span class="hero-pill">Experiencias culturales</span>
+      <span class="hero-pill">Paneles con artistas</span>
+      <span class="hero-pill">Conferencias</span>
+      <span class="hero-pill">Showcases</span>
+      <span class="hero-pill">Networking</span>
+      <span class="hero-pill">Conciertos</span>
+    </div>
+  </div>
+</section>
+
+<section class="section agenda" id="agenda">
+  <div class="container">
+    <div class="eyebrow reveal">La agenda · El line-up</div>
+    <h2 class="reveal">Cuatro días, un mismo pulso</h2>
+    <p class="agenda-sub reveal">Consulta la programación completa por día. La Feria Comercial y el Hall of Fame permanecen abiertos todo el día en el Centro Cultural de Cali.</p>
+
+    <div class="agenda-header-art reveal">
+      <div class="ah-banner active" data-day="mie">
+        <img src="images/publico-angosto.webp" alt="Conferencias y paneles">
+        <div class="ah-caption">CONFERENCIAS &amp; PANELES</div>
+      </div>
+      <div class="ah-banner" data-day="jue">
+        <img src="images/tambor-angosto.webp" alt="Clínicas de percusión">
+        <div class="ah-caption">CLÍNICAS DE PERCUSIÓN</div>
+      </div>
+      <div class="ah-banner" data-day="vie">
+        <img src="images/pareja-angosto.webp" alt="Salsa Es Baile">
+        <div class="ah-caption">SALSA ES BAILE</div>
+      </div>
+      <div class="ah-banner" data-day="sab">
+        <img src="images/musicos-angosto.webp" alt="Súper Concierto de Cierre">
+        <div class="ah-caption">SÚPER CONCIERTO DE CIERRE</div>
+      </div>
+    </div>
+
+    <div class="day-tabs reveal">
+      <button class="day-tab active" data-day="mie">Miércoles 16</button>
+      <button class="day-tab" data-day="jue">Jueves 17</button>
+      <button class="day-tab" data-day="vie">Viernes 18</button>
+      <button class="day-tab" data-day="sab">Sábado 19</button>
+    </div>
+
+    <div class="reveal">
+      <div class="agenda-panel active" id="panel-mie">
+        <div class="agenda-list">
+          <div class="agenda-fair-note highlight"><span class="fn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M3 9l1-5h16l1 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 9v10h14V9"/><path d="M9 21v-6h6v6"/></svg></span> Feria Comercial y Hall of Fame — abiertos todo el día, entrada libre con tu boleta <span class="fn-hours">9:00 AM – 8:30 PM</span></div>
+          <div class="agenda-row destacado"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title"><span class="star">★</span>Conferencia inaugural: La nueva era de la salsa</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Letras y compositores: el barrio y el amor</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">El soneo e identidad del Sonero</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-especial">Making the Hit</span><span class="ag-title">Espacio continuo de producción</span><span class="ag-venue">Salón de Música</span></div>
+          <div class="agenda-row"><span class="ag-time">10:15 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Las mujeres de la Salsa: empoderamiento y legados</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">10:15 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Nuevo sonido: proceso creativo y tendencias</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">11:00 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Grandes escenarios e infraestructura de la salsa</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">11:30 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">La Salsa en la era digital y difusión masiva</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">11:30 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">El baile de la salsa: cuerpo, identidad y evolución</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-fair-note">Almuerzo 12:15 – 1:30 PM</div>
+          <div class="agenda-row"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">El negocio editorial y sociedades de gestión</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-especial">Making the Hit</span><span class="ag-title">Sesiones de la tarde</span><span class="ag-venue">Salón de Música</span></div>
+          <div class="agenda-row"><span class="ag-time">2:00 PM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Billboard Charts &amp; Data Analytics</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">2:45 PM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Salsa por generaciones / Los salvadores de la Salsa</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">4:00 PM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Management, modelos de negocio y visión A&amp;R</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">4:00 PM</span><span class="ag-tag tag-clinica">Clínica</span><span class="ag-title">Ensamble: instrumentación, fusión y descarga — Día 1</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row destacado"><span class="ag-time">6:00 PM</span><span class="ag-tag tag-show">Showcase</span><span class="ag-title"><span class="star">★</span>Nuevos talentos y artistas consagrados</span><span class="ag-venue">Hasta 8:30 PM</span></div>
+        </div>
+        <div class="agenda-legend">
+          <span><i style="background:#F0A9A2"></i>Conferencias / Paneles</span>
+          <span><i style="background:#9FD4D4"></i>Clínicas</span>
+          <span><i style="background:var(--gold-light)"></i>Showcases / Especiales</span>
+          <span><i style="background:var(--red-2)"></i>Concierto</span>
+        </div>
+      </div>
+
+      <div class="agenda-panel" id="panel-jue">
+        <div class="agenda-list">
+          <div class="agenda-fair-note highlight"><span class="fn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M3 9l1-5h16l1 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 9v10h14V9"/><path d="M9 21v-6h6v6"/></svg></span> Feria Comercial y Hall of Fame — abiertos todo el día, entrada libre con tu boleta <span class="fn-hours">9:00 AM – 8:30 PM</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Power Players del Mercado Latino</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Locutores que marcaron historia radial</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">La salsa en podcasts: The Influencer Effect</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-especial">Making the Hit</span><span class="ag-title">Espacio continuo</span><span class="ag-venue">Salón de Música</span></div>
+          <div class="agenda-row"><span class="ag-time">10:15 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Streaming: Spotify, YouTube y consumo digital</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">10:15 AM</span><span class="ag-tag tag-clinica">Clínica</span><span class="ag-title">Clínica 1: Percusión — Timbal y Bongó</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">11:00 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">El ecosistema del entertainment en vivo</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">11:30 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Industria creativa y festivales</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">11:30 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Mujeres en la Industria Musical</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-fair-note">Almuerzo 12:15 – 1:30 PM</div>
+          <div class="agenda-row"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Programación radial: criterios de selección</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-especial">Making the Hit</span><span class="ag-title">Sesiones de la tarde</span><span class="ag-venue">Salón de Música</span></div>
+          <div class="agenda-row destacado"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-especial">Conversatorio</span><span class="ag-title"><span class="star">★</span>Entre Leyendas: conversaciones de Super Estrellas</span><span class="ag-venue">Sala Principal</span></div>
+          <div class="agenda-row"><span class="ag-time">2:00 PM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">¿A dónde va la salsa? Exigencias del futuro</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">2:45 PM</span><span class="ag-tag tag-clinica">Clínica</span><span class="ag-title">Clínica 2: Armonía — Bajo y Piano</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">4:00 PM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Transformación del formato: del acetato al 360</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">4:00 PM</span><span class="ag-tag tag-clinica">Clínica</span><span class="ag-title">Clínica complementaria: el montuno y la clave</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row destacado"><span class="ag-time">6:00 PM</span><span class="ag-tag tag-show">Showcase</span><span class="ag-title"><span class="star">★</span>Nuevos talentos y artistas consagrados</span><span class="ag-venue">Hasta 8:30 PM</span></div>
+        </div>
+        <div class="agenda-legend">
+          <span><i style="background:#F0A9A2"></i>Conferencias / Paneles</span>
+          <span><i style="background:#9FD4D4"></i>Clínicas</span>
+          <span><i style="background:var(--gold-light)"></i>Showcases / Especiales</span>
+          <span><i style="background:var(--red-2)"></i>Concierto</span>
+        </div>
+      </div>
+
+      <div class="agenda-panel" id="panel-vie">
+        <div class="agenda-list">
+          <div class="agenda-fair-note highlight"><span class="fn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M3 9l1-5h16l1 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 9v10h14V9"/><path d="M9 21v-6h6v6"/></svg></span> Feria Comercial y Hall of Fame — abiertos todo el día, entrada libre con tu boleta <span class="fn-hours">9:00 AM – 8:30 PM</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Productores: el diseño del sonido de la salsa</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">La Academia: conversación de melómanos</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-clinica">Clínica</span><span class="ag-title">Clínica 3: Vientos — Trompeta, Trombón y Violín</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">9:00 AM</span><span class="ag-tag tag-especial">Making the Hit</span><span class="ag-title">Espacio continuo</span><span class="ag-venue">Salón de Música</span></div>
+          <div class="agenda-row"><span class="ag-time">10:15 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">La intersección entre la Salsa y lo Urbano</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">10:15 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">La salsa en el mundo: diáspora y globalización</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">11:00 AM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Salsa por generaciones / Los salvadores de la Salsa</span><span class="ag-venue">Salón Farallones</span></div>
+          <div class="agenda-row"><span class="ag-time">11:30 AM</span><span class="ag-tag tag-conf">Conferencia</span><span class="ag-title">Establecimientos salseros: bares, clubes y espacios</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">11:30 AM</span><span class="ag-tag tag-clinica">Clínica</span><span class="ag-title">Clínica 4: Arreglos orquestales en la salsa</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-fair-note">Almuerzo 12:15 – 1:30 PM</div>
+          <div class="agenda-row destacado"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-especial">Especial</span><span class="ag-title"><span class="star">★</span>El Soundtrack de la América Macondiana</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row destacado"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-especial">Especial</span><span class="ag-title"><span class="star">★</span>El Soundtrack de la América Macondiana — Especial</span><span class="ag-venue">Sala Principal</span></div>
+          <div class="agenda-row"><span class="ag-time">1:30 PM</span><span class="ag-tag tag-especial">Making the Hit</span><span class="ag-title">Sesiones de la tarde</span><span class="ag-venue">Salón de Música</span></div>
+          <div class="agenda-row"><span class="ag-time">2:45 PM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">La identidad rítmica del Pacífico y la salsa</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row"><span class="ag-time">4:00 PM</span><span class="ag-tag tag-conf">Panel</span><span class="ag-title">Nuevas narrativas: salsa en cine, moda y arte</span><span class="ag-venue">Salón Madera</span></div>
+          <div class="agenda-row"><span class="ag-time">4:00 PM</span><span class="ag-tag tag-conf">Mesa redonda</span><span class="ag-title">El futuro del género en Latinoamérica</span><span class="ag-venue">Anfiteatro</span></div>
+          <div class="agenda-row destacado"><span class="ag-time">7:00 PM</span><span class="ag-tag tag-show">Espectáculo</span><span class="ag-title"><span class="star">★</span>Salsa Es Baile — baile, talento y pasión</span><span class="ag-venue">Arena Cañaveralejo · Hasta 12:00 AM</span></div>
+        </div>
+        <div class="agenda-legend">
+          <span><i style="background:#F0A9A2"></i>Conferencias / Paneles</span>
+          <span><i style="background:#9FD4D4"></i>Clínicas</span>
+          <span><i style="background:var(--gold-light)"></i>Showcases / Especiales</span>
+          <span><i style="background:var(--red-2)"></i>Concierto</span>
+        </div>
+      </div>
+
+      <div class="agenda-panel" id="panel-sab">
+        <div class="agenda-list" style="max-height:none;">
+          <div class="agenda-row destacado sab-hero" style="grid-template-columns:1fr; display:block; padding:32px 26px;">
+            <div class="sab-mic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></div>
+            <div class="ag-title" style="font-family:var(--display); font-size:26px; color:var(--gold-light); display:block; margin-bottom:10px;">Súper Concierto de Cierre</div>
+            <div style="font-family:var(--label); font-size:12.5px; color:rgba(243,231,216,.7); letter-spacing:.03em; margin-bottom:16px;">Estadio Pascual Guerrero · 6:00 PM a 3:00 AM</div>
+            <div style="font-family:var(--label); font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:8px;">Line-up principal</div>
+            <div style="font-family:var(--display); font-size:19px; color:var(--cream-2); line-height:1.5;">Artista 1 · Artista 2 · Artista 3 <span style="font-family:var(--label); font-size:11px; color:rgba(243,231,216,.45); text-transform:uppercase; letter-spacing:.05em;">(por confirmar)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cinemagraph-band">
+  <div class="cg-media"><img src="images/pareja-salsa.webp" alt="Salsa en movimiento"></div>
+  <div class="cg-overlay"></div>
+  <div class="cg-text">
+    <div class="cg-quote">"Se siente en cada acorde, en cada paso, en cada calle de Cali."</div>
+    <div class="cg-label">Salsa Music Week · 15–19 de septiembre</div>
+    <a href="#entradas" class="cg-cta">Comprar entradas</a>
+  </div>
+</section>
+
+<section class="section" id="experiencia">
+  <div class="container">
+    <div class="eyebrow reveal">La experiencia</div>
+    <h2 class="reveal" style="font-size:clamp(32px,4.4vw,50px); color:var(--cream-2); max-width:640px;">Industria, cultura y espectáculo en un mismo escenario</h2>
+    <div class="exp-grid reveal">
+      <div class="exp-card">
+        <div class="exp-num">Conferencias &amp; Paneles</div>
+        <div class="exp-title">La conversación de la industria</div>
+        <div class="exp-desc">Charts, negocio editorial, streaming, A&R y el futuro del género, con los power players del mercado latino.</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-num">Académicos del Género</div>
+        <div class="exp-title">Percusión, vientos, armonía y clave</div>
+        <div class="exp-desc">Masterclasses de timbal, bongó, trompeta, trombón, bajo y piano dictadas por maestros del género.</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-num">Hall of Fame</div>
+        <div class="exp-title">La memoria viva de la salsa</div>
+        <div class="exp-desc">Un recorrido permanente por los pasillos del Centro Cultural en honor a quienes construyeron el género.</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-num">Showcases Nocturnos</div>
+        <div class="exp-title">Nuevos talentos y artistas consagrados</div>
+        <div class="exp-desc">Cada noche, de 6:00 a 8:30 PM, el escenario se abre a las nuevas voces y a las estrellas ya consagradas de la salsa.</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-num">Salsa Es Baile</div>
+        <div class="exp-title">Cuerpo, talento y pasión</div>
+        <div class="exp-desc">Espectáculo de baile en vivo en Arena Cañaveralejo, viernes 18 de 7:00 PM a 12:00 AM.</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-num">Feria Comercial</div>
+        <div class="exp-title">Todo el día, todos los días</div>
+        <div class="exp-desc">Marcas, sellos, productores y servicios de la industria musical reunidos en la Plazoleta del Centro Cultural.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section">
+  <div class="container-full">
+    <div class="gallery-track" id="galleryTrack">
+      <div class="gallery-item" aria-hidden="true"><img src="images/publico.webp" alt="Sala de conferencias durante una charla"></div>
+      <div class="gallery-item"><img src="images/pareja-salsa-2.webp" alt="Pareja bailando salsa">
+      <div class="gallery-video-overlay">
+        <img src="images/logo-grande.webp" alt="Billboard Salsa Music Week" class="gallery-video-logo">
+        <div class="gallery-video-title">Así se vive Salsa Music Week</div>
+        <button class="gallery-play-btn" id="galleryPlayBtn" type="button" aria-label="Reproducir video en Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+    </div>
+      <div class="gallery-item"><img src="images/musicos.webp" alt="Concierto de salsa en vivo"></div>
+      <div class="gallery-item"><img src="images/tambor.webp" alt="Percusionista tocando conga"></div>
+      <div class="gallery-item"><img src="images/publico.webp" alt="Sala de conferencias durante una charla"></div>
+      <div class="gallery-item" aria-hidden="true"><img src="images/pareja-salsa-2.webp" alt="Pareja bailando salsa">
+      <div class="gallery-video-overlay">
+        <img src="images/logo-grande.webp" alt="Billboard Salsa Music Week" class="gallery-video-logo" aria-hidden="true">
+        <div class="gallery-video-title" aria-hidden="true">Así se vive Salsa Music Week</div>
+        <button class="gallery-play-btn" tabindex="-1" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+    </div>
+    </div>
+    <div class="gallery-nav container">
+      <button class="gallery-arrow" id="galleryPrev" aria-label="Anterior">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="gallery-arrow" id="galleryNext" aria-label="Siguiente">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section closing" id="cierre">
+  <div class="closing-bg"><img src="images/pareja-salsa-3.webp" alt="Súper Concierto de Cierre"></div>
+  <div class="container">
+    <div class="eyebrow">Sábado 19 de septiembre · Noche de cierre</div>
+    <h2>SÚPER CONCIERTO<br>DE CIERRE</h2>
+    <div class="sub">Billboard Concierto de la Salsa · Estadio Pascual Guerrero</div>
+    <div class="closing-meta">
+      <div><div class="cm-num">40.000</div><div class="cm-label">Capacidad</div></div>
+      <div><div class="cm-num">6PM–3AM</div><div class="cm-label">Horario</div></div>
+      <div><div class="cm-num">1</div><div class="cm-label">Escenario único</div></div>
+    </div>
+    <p class="desc">El gran concierto de estrellas de la salsa. Las leyendas y estrellas del género en un solo escenario. Una producción única e irrepetible.</p>
+    <a href="#entradas" class="btn-primary">Quiero estar ahí</a>
+  </div>
+</section>
+
+<section class="section pricing" id="entradas">
+  <div class="container">
+    <div class="eyebrow reveal">Entradas</div>
+    <h2 class="reveal">Elige tu experiencia</h2>
+    <p class="pricing-sub reveal">Todas las entradas incluyen acceso a la Feria Comercial y el Hall of Fame durante los cinco días del evento.</p>
+    <div class="ticket-tiers reveal">
+      <div class="ticket-row">
+        <div class="tr-main">
+          <div class="tr-left">
+            <div class="tr-etapa">Pase Industria</div>
+            <button class="tr-toggle" type="button" data-target="tier-industria">
+              Más info
+              <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="tr-price"><span class="tr-desde">Desde</span><span class="tr-amount">$XXX.000 COP</span></div>
+          <a href="#" class="tr-cta">Entradas
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <div class="tr-detail" id="tier-industria">
+          <div class="tr-detail-inner">
+            <ul>
+              <li>Acceso a conferencias y paneles</li>
+              <li>Clínicas magistrales</li>
+              <li>Feria comercial y Hall of Fame</li>
+              <li>Showcases nocturnos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-row featured">
+        <div class="tr-main">
+          <div class="tr-left">
+            <div class="tr-etapa">Pase VIP Completo<span class="flag">Más popular</span></div>
+            <button class="tr-toggle" type="button" data-target="tier-vip">
+              Más info
+              <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="tr-price"><span class="tr-desde">Desde</span><span class="tr-amount">$XXX.000 COP</span></div>
+          <a href="#" class="tr-cta">Entradas
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <div class="tr-detail" id="tier-vip">
+          <div class="tr-detail-inner">
+            <ul>
+              <li>Todo lo del Pase Industria</li>
+              <li>Asientos preferenciales en Sala Principal</li>
+              <li>Acceso a Salsa Es Baile</li>
+              <li>Entrada al Súper Concierto de Cierre</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-row">
+        <div class="tr-main">
+          <div class="tr-left">
+            <div class="tr-etapa">Solo Súper Concierto</div>
+            <button class="tr-toggle" type="button" data-target="tier-concierto">
+              Más info
+              <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="tr-price"><span class="tr-desde">Desde</span><span class="tr-amount">$XXX.000 COP</span></div>
+          <a href="#" class="tr-cta">Entradas
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <div class="tr-detail" id="tier-concierto">
+          <div class="tr-detail-inner">
+            <ul>
+              <li>Acceso al Súper Concierto de Cierre</li>
+              <li>Estadio Pascual Guerrero</li>
+              <li>Sábado 19 · 6:00 PM – 3:00 AM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="price-note">*Precios y disponibilidad sujetos a confirmación oficial — actualizar antes de publicar la página.</p>
+  </div>
+</section>
+
+<section class="section final" id="contacto">
+  <div class="container">
+    <div class="final-head">
+      <h2>No dejes pasar<br>Salsa Music Week</h2>
+      <p class="lead">15 al 19 de septiembre en Cali, Colombia. Entradas limitadas para las conferencias, clínicas y el Súper Concierto de Cierre.</p>
+    </div>
+
+    <div class="final-grid">
+      <div class="final-buy">
+        <div class="eyebrow">Ya decidiste</div>
+        <h3>Compra tu boleta ahora</h3>
+        <p>Elige entre Pase Industria, Pase VIP Completo o solo el Súper Concierto de Cierre.</p>
+        <a href="#entradas" class="btn-primary">Comprar entradas</a>
+      </div>
+      <div class="final-contact">
+        <div class="eyebrow">¿Aún no decides?</div>
+        <h3>Entérate primero</h3>
+        <p>Déjanos tus datos y te contactamos con toda la información.</p>
+        <form id="leadForm" class="lead-form">
+          <div class="form-row">
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="tel" placeholder="Celular" required>
+          </div>
+          <div class="form-row">
+            <input type="email" placeholder="Correo electrónico" required style="width:100%;">
+          </div>
+          <div class="form-row">
+            <select required>
+              <option value="" disabled selected>¿Qué te interesa?</option>
+              <option>Pase Industria (General)</option>
+              <option>Pase VIP Completo</option>
+              <option>Solo Súper Concierto de Cierre</option>
+              <option>Quiero ser patrocinador</option>
+              <option>Soy prensa / medios</option>
+            </select>
+          </div>
+          <label class="consent-row">
+            <input type="checkbox" required>
+            <span>Acepto el <a href="#privacidad">tratamiento de datos personales</a> conforme a la política de privacidad.</span>
+          </label>
+          <button type="submit">Enviar inscripción</button>
+        </form>
+        <div class="form-msg" id="formMsg">¡Gracias! Te contactaremos pronto.</div>
+      </div>
+    </div>
+    <div class="hashtag">#BILLBOARDSALSAMUSICWEEK</div>
+  </div>
+</section>
+
+<section class="social-section">
+  <div class="container">
+    <div class="social-inner">
+      <div class="social-text">
+        <div class="eyebrow">Redes sociales</div>
+        <h2>Síguenos para no perderte nada</h2>
+        <p>Entérate primero de anuncios de artistas, agenda, venta de entradas y todo lo que pasa antes, durante y después de Salsa Music Week.</p>
+        <div class="hashtag-chip">#BILLBOARDSALSAMUSICWEEK</div>
+      </div>
+      <div class="social-grid">
+        <a href="#" class="social-card sc-instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="#" class="social-card sc-tiktok" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3c.4 2.2 1.9 3.7 4.5 4v3.1c-1.6 0-3-.5-4.5-1.4V15a5.5 5.5 0 1 1-5.5-5.5c.3 0 .6 0 .9.1v3.2a2.4 2.4 0 1 0 1.7 2.3V3H14z"/></svg>
+          <span>TikTok</span>
+        </a>
+        <a href="#" class="social-card sc-facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="#" class="social-card sc-youtube" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a2.994 2.994 0 0 0-2.107-2.117C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.391.524A2.994 2.994 0 0 0 .502 6.186 31.26 31.26 0 0 0 0 12a31.26 31.26 0 0 0 .502 5.814 2.994 2.994 0 0 0 2.107 2.117c1.886.524 9.391.524 9.391.524s7.505 0 9.391-.524a2.994 2.994 0 0 0 2.107-2.117A31.26 31.26 0 0 0 24 12a31.26 31.26 0 0 0-.502-5.814zM9.75 15.568V8.432L15.818 12 9.75 15.568z"/></svg>
+          <span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="brand-lockup">
+        <img src="images/logo-horizontal.webp" alt="Billboard · Salsa Music Week" class="footer-logo-img">
+      </div>
+      <div class="footer-nav">
+        <a href="#agenda">Agenda</a>
+        <a href="evento.html#evento-info">Sobre el evento</a>
+        <a href="evento.html#sedes">Sedes</a>
+        <a href="#entradas">Entradas</a>
+        <a href="patrocinadores.html">Patrocinadores</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>Billboard Colombia · Cali, Colombia · 15–19 de septiembre de 2026</div>
+      <div class="footer-legal">
+        <a href="#terminos">Términos y condiciones</a>
+        <span>·</span>
+        <a href="#privacidad">Política de privacidad</a>
+      </div>
+      <div>contacto@billboard.com.co</div>
+    </div>
+  </div>
+</footer>
+
+<div class="ig-lightbox" id="igLightbox">
+  <div class="ig-lightbox-backdrop" id="igLightboxBackdrop"></div>
+  <div class="ig-lightbox-inner">
+    <button class="ig-lightbox-close" id="igLightboxClose" aria-label="Cerrar">×</button>
+    <div class="ig-embed-wrap" id="igEmbedWrap"></div>
+  </div>
+</div>
+
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-inner">
+    <button class="cookie-close" id="cookieClose" aria-label="Cerrar">×</button>
+    <p>Usamos cookies propias y de terceros para mejorar tu experiencia y analizar el uso del sitio. Puedes aceptarlas o rechazarlas.</p>
+    <div class="cookie-actions">
+      <button class="cookie-btn cookie-reject" id="cookieReject">Rechazar</button>
+      <button class="cookie-btn cookie-accept" id="cookieAccept">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const burger = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  const tabs = document.querySelectorAll('.day-tab');
+  const panels = document.querySelectorAll('.agenda-panel');
+  const banners = document.querySelectorAll('.ah-banner');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      banners.forEach(b => b.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('panel-' + tab.dataset.day).classList.add('active');
+      document.querySelector('.ah-banner[data-day="' + tab.dataset.day + '"]').classList.add('active');
+    });
+  });
+
+  // Agenda submenu: jump straight to a given day from the "Agenda" dropdown
+  function activateAgendaDay(day){
+    const tab = document.querySelector('.day-tab[data-day="' + day + '"]');
+    if(!tab) return;
+    tab.click();
+    const agendaSection = document.getElementById('agenda');
+    if(agendaSection) agendaSection.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  document.querySelectorAll('a[data-agenda-day]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      activateAgendaDay(link.dataset.agendaDay);
+    });
+  });
+  const agendaDayMatch = window.location.hash.match(/^#agenda-(\w+)$/);
+  if(agendaDayMatch) activateAgendaDay(agendaDayMatch[1]);
+
+  // Ticket row "Más info" toggles
+  document.querySelectorAll('.tr-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.closest('.ticket-row').classList.toggle('open');
+    });
+  });
+
+  const target = new Date('2026-09-15T09:00:00-05:00').getTime();
+  function updateCountdown(){
+    const now = Date.now();
+    const diff = target - now;
+    if(diff <= 0){
+      document.getElementById('cd-days').textContent = '0';
+      document.getElementById('cd-hours').textContent = '0';
+      document.getElementById('cd-mins').textContent = '0';
+      document.getElementById('cd-secs').textContent = '0';
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-days').textContent = d;
+    document.getElementById('cd-hours').textContent = h;
+    document.getElementById('cd-mins').textContent = m;
+    document.getElementById('cd-secs').textContent = s;
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  document.getElementById('leadForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('formMsg').style.display = 'block';
+    this.reset();
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Count-up animation for sponsor stats
+  const countEls = document.querySelectorAll('.ss-num[data-count]');
+  const countObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const el = entry.target;
+        const target = parseInt(el.dataset.count, 10);
+        const prefix = el.dataset.prefix || '';
+        const suffix = el.dataset.suffix || '';
+        const duration = 1100;
+        const start = performance.now();
+        function tick(now){
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = prefix + Math.round(target * eased) + suffix;
+          if(p < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+        countObserver.unobserve(el);
+      }
+    });
+  }, {threshold:.4});
+  countEls.forEach(el => countObserver.observe(el));
+
+  // Cookie banner (session-only — no persistent storage in this preview environment;
+  // wire up to a real cookie/consent library on production)
+  const cookieBanner = document.getElementById('cookieBanner');
+  function dismissCookieBanner(){
+    cookieBanner.classList.remove('show');
+  }
+  document.getElementById('cookieAccept').addEventListener('click', dismissCookieBanner);
+  document.getElementById('cookieReject').addEventListener('click', dismissCookieBanner);
+  document.getElementById('cookieClose').addEventListener('click', dismissCookieBanner);
+  setTimeout(() => cookieBanner.classList.add('show'), 900);
+
+  // Gallery carousel arrows (infinite loop via cloned first/last items)
+  const galleryTrack = document.getElementById('galleryTrack');
+  const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+  const galleryFirstReal = 1;
+  const galleryLastReal = galleryItems.length - 2;
+  const galleryLastIndex = galleryItems.length - 1;
+
+  function galleryStep(){
+    if(!galleryItems.length) return 340;
+    const trackStyle = getComputedStyle(galleryTrack);
+    const gap = parseFloat(trackStyle.columnGap || trackStyle.gap) || 0;
+    return galleryItems[0].getBoundingClientRect().width + gap;
+  }
+  function galleryClosestIndex(){
+    const trackRect = galleryTrack.getBoundingClientRect();
+    const center = trackRect.left + trackRect.width / 2;
+    let closest = 0, closestDist = Infinity;
+    galleryItems.forEach((item, i) => {
+      const r = item.getBoundingClientRect();
+      const dist = Math.abs((r.left + r.width / 2) - center);
+      if(dist < closestDist){ closestDist = dist; closest = i; }
+    });
+    return closest;
+  }
+  function galleryHighlight(){
+    const idx = galleryClosestIndex();
+    galleryItems.forEach((item, i) => item.classList.toggle('is-active', i === idx));
+  }
+  function galleryGoTo(index, smooth){
+    galleryTrack.scrollTo({left: galleryStep() * index, behavior: smooth ? 'smooth' : 'auto'});
+  }
+
+  document.getElementById('galleryPrev').addEventListener('click', () => {
+    galleryTrack.scrollBy({left: -galleryStep(), behavior: 'smooth'});
+  });
+  document.getElementById('galleryNext').addEventListener('click', () => {
+    galleryTrack.scrollBy({left: galleryStep(), behavior: 'smooth'});
+  });
+
+  let galleryHighlightTicking = false;
+  let galleryEndTimer = null;
+  galleryTrack.addEventListener('scroll', () => {
+    if(!galleryHighlightTicking){
+      requestAnimationFrame(() => { galleryHighlight(); galleryHighlightTicking = false; });
+      galleryHighlightTicking = true;
+    }
+    // once scrolling settles, if we've landed on a cloned edge item, jump silently to its real twin
+    clearTimeout(galleryEndTimer);
+    galleryEndTimer = setTimeout(() => {
+      const idx = galleryClosestIndex();
+      if(idx === 0){
+        galleryGoTo(galleryLastReal, false);
+        galleryHighlight();
+      } else if(idx === galleryLastIndex){
+        galleryGoTo(galleryFirstReal, false);
+        galleryHighlight();
+      }
+    }, 130);
+  });
+
+  window.addEventListener('load', () => {
+    galleryGoTo(galleryFirstReal, false);
+    galleryHighlight();
+  });
+  galleryGoTo(galleryFirstReal, false);
+  galleryHighlight();
+
+  // Instagram video lightbox (opened from the gallery play button)
+  const IG_PERMALINK = 'https://www.instagram.com/reel/DZsfsLQxbTD/';
+  const igLightbox = document.getElementById('igLightbox');
+  const igEmbedWrap = document.getElementById('igEmbedWrap');
+
+  function igEmbedMarkup(){
+    return `<blockquote class="instagram-media" data-instgrm-permalink="${IG_PERMALINK}" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px auto; max-width:460px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+      <div style="padding:16px;">
+        <a href="${IG_PERMALINK}" style="background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank" rel="noopener">
+          <div style="display:flex; flex-direction:row; align-items:center;">
+            <div style="background-color:#F4F4F4; border-radius:50%; flex-grow:0; height:40px; margin-right:14px; width:40px;"></div>
+            <div style="display:flex; flex-direction:column; flex-grow:1; justify-content:center;">
+              <div style="background-color:#F4F4F4; border-radius:4px; flex-grow:0; height:14px; margin-bottom:6px; width:100px;"></div>
+              <div style="background-color:#F4F4F4; border-radius:4px; flex-grow:0; height:14px; width:60px;"></div>
+            </div>
+          </div>
+          <div style="padding:19% 0;"></div>
+          <div style="display:block; height:50px; margin:0 auto 12px; width:50px;">
+            <svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink">
+              <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                <g transform="translate(-511.000000, -20.000000)" fill="#000000">
+                  <g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div style="padding-top:8px;">
+            <div style="color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">Ver esta publicación en Instagram</div>
+          </div>
+        </a>
+        <p style="color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+          <a href="${IG_PERMALINK}" style="color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank" rel="noopener">Una publicación compartida por Billboard Colombia (@billboard.colombia)</a>
+        </p>
+      </div>
+    </blockquote>`;
+  }
+
+  function openIgLightbox(){
+    igEmbedWrap.innerHTML = igEmbedMarkup();
+    igLightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    const processEmbed = () => { if(window.instgrm) window.instgrm.Embeds.process(); };
+    if(window.instgrm){
+      processEmbed();
+    } else {
+      const waitForIg = setInterval(() => {
+        if(window.instgrm){ processEmbed(); clearInterval(waitForIg); }
+      }, 200);
+    }
+  }
+  function closeIgLightbox(){
+    igLightbox.classList.remove('open');
+    document.body.style.overflow = '';
+    igEmbedWrap.innerHTML = '';
+  }
+  const galleryPlayBtn = document.getElementById('galleryPlayBtn');
+  if(galleryPlayBtn){
+    galleryPlayBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      openIgLightbox();
+    });
+  }
+  document.getElementById('igLightboxClose').addEventListener('click', closeIgLightbox);
+  document.getElementById('igLightboxBackdrop').addEventListener('click', closeIgLightbox);
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && igLightbox.classList.contains('open')) closeIgLightbox();
+  });
+</script>
+<script async src="//www.instagram.com/embed.js"></script>
+
+</body>
 </html>
