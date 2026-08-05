@@ -363,6 +363,18 @@
   @media(max-width:560px){.exp-grid{grid-template-columns:1fr;}}
   .exp-card{background:var(--black-2); padding:36px 28px; transition:background .25s;}
   .exp-card:hover{background:#1D1310;}
+  .lineup-sub{max-width:600px; color:rgba(243,231,216,.72); font-size:15.5px; line-height:1.7;}
+  .lineup-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:50px;}
+  @media(max-width:900px){.lineup-grid{grid-template-columns:repeat(3,1fr);}}
+  @media(max-width:640px){.lineup-grid{grid-template-columns:repeat(2,1fr); gap:14px;}}
+  .lineup-card{background:var(--black-2); border:1px solid rgba(212,168,67,.2); border-radius:14px; overflow:hidden; transition:transform .25s, border-color .25s;}
+  .lineup-card:hover{transform:translateY(-4px); border-color:rgba(212,168,67,.55);}
+  .lineup-photo{aspect-ratio:3/4; background:linear-gradient(160deg,var(--maroon),var(--black)); display:flex; align-items:center; justify-content:center; color:var(--gold); position:relative;}
+  .lineup-photo svg{width:46px; height:46px; opacity:.8;}
+  .lineup-photo::after{content:"Foto"; position:absolute; bottom:12px; font-family:var(--label); font-size:9px; letter-spacing:.22em; text-transform:uppercase; color:rgba(233,206,143,.5);}
+  .lineup-photo.has-photo::after{content:none;}
+  .lineup-photo img{width:100%; height:100%; object-fit:cover; object-position:top center;}
+  .lineup-name{font-family:var(--label); font-weight:700; font-size:13px; letter-spacing:.06em; text-transform:uppercase; text-align:center; color:var(--cream-2); padding:16px 10px;}
   .exp-num{font-family:var(--label); font-size:21px; font-weight:800; letter-spacing:.01em; color:var(--gold); line-height:1.2;}
   .exp-title{font-family:var(--label); font-weight:500; font-size:13.5px; letter-spacing:.03em; text-transform:uppercase; margin-top:8px; color:rgba(243,231,216,.55);}
   .exp-desc{font-size:14.5px; color:rgba(243,231,216,.72); margin-top:14px; padding-top:14px; border-top:1px solid rgba(243,231,216,.08);}
@@ -436,7 +448,7 @@
   .tr-detail-inner{padding:0 26px 22px; border-top:1px solid rgba(243,231,216,.08); margin-top:2px;}
   .tr-detail-inner ul{padding-top:16px; font-size:13.5px; color:rgba(243,231,216,.75);}
   .tr-detail-inner li{padding:5px 0 5px 20px; position:relative;}
-  .tr-detail-inner li::before{content:"â€”"; position:absolute; left:0; color:var(--gold);}
+  .tr-detail-inner li::before{content:"—"; position:absolute; left:0; color:var(--gold);}
 
   .sponsors-compact{background:var(--cream); color:var(--ink); padding:70px 0;}
   .sponsors-head{max-width:640px; margin:0 auto 44px; text-align:center;}

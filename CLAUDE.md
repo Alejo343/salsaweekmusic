@@ -15,6 +15,8 @@ Static marketing site for **Billboard Salsa Music Week** (Cali, Colombia). Plain
 - `proyectosalsa/apps-script.gs` — the Google Apps Script backend (deployed separately via the Apps Script editor, not part of this repo's runtime). Receives the form POST and appends a row to a Google Sheet tab named `Postulaciones`. See the setup comment at the top of the file for deployment steps.
 - `images/`, `logos/`, `logos_sin_fondo/`, `fondos/`, `Fondos Presentaciones/` — static image assets referenced by relative path from the HTML/CSS.
 - `robots.txt` — served as-is.
+- `BROADW.TTF` — custom display font, used only via `@font-face` in `proyectosalsa/index.html`'s inline `<style>`, not in `styles.css`.
+- `main.js` — empty, unreferenced by any page; not part of the actual runtime.
 
 ## Working conventions
 
