@@ -796,6 +796,24 @@
           }
         };
 
+      // GA4: eventos de clic en botones de compra
+      document.querySelectorAll('a[href*="tuboleta.com"]').forEach((a) => {
+        a.addEventListener("click", () => {
+          if (typeof gtag === "function")
+            gtag("event", "click_comprar_concierto", {
+              link_url: a.href,
+            });
+        });
+      });
+      document.querySelectorAll('a[href*="biotickets.com"]').forEach((a) => {
+        a.addEventListener("click", () => {
+          if (typeof gtag === "function")
+            gtag("event", "click_comprar_conferencias", {
+              link_url: a.href,
+            });
+        });
+      });
+
       // Reveal on scroll
       const io = new IntersectionObserver(
         (entries) => {
