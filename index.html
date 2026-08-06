@@ -454,6 +454,7 @@
             <button class="btn btn-primary ct-btn" id="ct-send">
               Enviar mensaje
             </button>
+            <div class="ct-msg" id="ct-msg"></div>
           </div>
           <aside class="ct-side">
             <div>
@@ -727,36 +728,59 @@
       cdTick();
       setInterval(cdTick, 1000);
 
-      // Formulario de contacto -> mailto
+      // Formulario de contacto -> SubmitJSON -> correo
+      const SUBMITJSON_ENDPOINT =
+        "https://api.submitjson.com/v1/submit/jKez16x8g";
+      const SUBMITJSON_API_KEY = "sjk_420c281aad974f4ebb8883bfd6e50214";
       const ctSend = document.getElementById("ct-send");
+      const ctMsg = document.getElementById("ct-msg");
       if (ctSend)
-        ctSend.onclick = () => {
+        ctSend.onclick = async () => {
           const v = (id) => (document.getElementById(id)?.value || "").trim();
           const nombre = v("ct-nombre"),
             correo = v("ct-correo"),
             cedula = v("ct-cedula"),
             celular = v("ct-celular"),
             asunto = v("ct-asunto");
-          const subject = encodeURIComponent(
-            asunto ? "Contacto SMW: " + asunto : "Contacto Salsa Music Week",
-          );
-          const body = encodeURIComponent(
-            "Nombre: " +
-              nombre +
-              "\nCorreo: " +
-              correo +
-              "\nCédula: " +
-              cedula +
-              "\nCelular: " +
-              celular +
-              "\n\nAsunto: " +
-              asunto,
-          );
-          window.location.href =
-            "mailto:contacto@billboard.com.co?subject=" +
-            subject +
-            "&body=" +
-            body;
+
+          if (!nombre || !correo) {
+            ctMsg.textContent =
+              "Por favor completa al menos tu nombre y correo.";
+            ctMsg.className = "ct-msg error";
+            return;
+          }
+
+          const originalText = ctSend.textContent;
+          ctSend.disabled = true;
+          ctSend.textContent = "Enviando…";
+          ctMsg.textContent = "";
+          ctMsg.className = "ct-msg";
+
+          try {
+            const res = await fetch(SUBMITJSON_ENDPOINT, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "X-API-Key": SUBMITJSON_API_KEY,
+              },
+              body: JSON.stringify({
+                data: { nombre, correo, cedula, celular, asunto },
+              }),
+            });
+            if (!res.ok) throw new Error("submitjson error " + res.status);
+            ctMsg.textContent = "¡Mensaje enviado! Te contactaremos pronto.";
+            ctMsg.className = "ct-msg success";
+            ["ct-nombre", "ct-cedula", "ct-correo", "ct-celular", "ct-asunto"].forEach(
+              (id) => (document.getElementById(id).value = ""),
+            );
+          } catch (err) {
+            ctMsg.textContent =
+              "Ocurrió un error al enviar. Escríbenos directo a contacto@billboard.com.co";
+            ctMsg.className = "ct-msg error";
+          } finally {
+            ctSend.disabled = false;
+            ctSend.textContent = originalText;
+          }
         };
 
       // Reveal on scroll

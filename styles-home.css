@@ -108,6 +108,9 @@ h2.title{font-family:var(--display); font-weight:800; font-size:clamp(32px,5.4vw
 .ct-input::placeholder{color:rgba(243,231,216,.4);}
 .ct-input:focus{outline:none; border-color:var(--gold);}
 .ct-btn{margin-top:6px; align-self:flex-start;}
+.ct-msg{font-family:var(--body); font-size:13.5px; margin-top:-4px;}
+.ct-msg.success{color:var(--gold-light);}
+.ct-msg.error{color:#e08a6a;}
 .ct-side{display:flex; flex-direction:column; gap:30px; border-left:1px solid rgba(212,168,67,.15); padding-left:42px;}
 .ct-side-label{font-family:var(--label); font-weight:800; letter-spacing:.16em; text-transform:uppercase; font-size:10.5px; color:var(--gold);}
 .ct-side-value{font-family:var(--label); font-weight:600; font-size:16px; color:var(--cream-2); margin-top:8px; display:inline-block; transition:color .2s;}
