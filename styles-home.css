@@ -289,11 +289,13 @@ footer{background:var(--black); border-top:1px solid rgba(212,168,67,.18); paddi
 .sponsor-item img{height:80px; width:auto; display:block; opacity:.85; filter:saturate(.9); transition:opacity .3s ease, transform .3s ease, filter .3s ease;}
 .sponsor-item:hover img{opacity:1; transform:translateY(-2px); filter:saturate(1);}
 .sponsor-item--brand img{height:104px;}
+.sponsor-item img.logo-cali{height:64px;}
 @media(max-width:820px){
   .sponsor-item{padding:0 20px;}
   .sponsor-item::before{height:56px;}
   .sponsor-item img{height:52px;}
   .sponsor-item--brand img{height:66px;}
+  .sponsor-item img.logo-cali{height:42px;}
 }
 @media(max-width:560px){
   .sponsors-row{row-gap:34px;}
@@ -301,6 +303,7 @@ footer{background:var(--black); border-top:1px solid rgba(212,168,67,.18); paddi
   .sponsor-item::before{display:none;}
   .sponsor-item img{height:44px;}
   .sponsor-item--brand img{height:54px;}
+  .sponsor-item img.logo-cali{height:36px;}
 }
 
 /* ============ MODAL ============ */
