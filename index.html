@@ -814,6 +814,22 @@
         });
       });
 
+      // Debug temporal: muestra el tamaño de pantalla/viewport con ?debug=size en la URL
+      if (new URLSearchParams(location.search).get("debug") === "size") {
+        const box = document.createElement("div");
+        box.style.cssText =
+          "position:fixed;bottom:12px;right:12px;z-index:9999;background:rgba(0,0,0,.85);color:#fff;font:12px/1.5 monospace;padding:10px 14px;border-radius:8px;white-space:pre;";
+        const update = () => {
+          box.textContent =
+            "viewport: " + window.innerWidth + "x" + window.innerHeight + "\n" +
+            "screen: " + screen.width + "x" + screen.height + "\n" +
+            "devicePixelRatio: " + window.devicePixelRatio;
+        };
+        update();
+        window.addEventListener("resize", update);
+        document.body.appendChild(box);
+      }
+
       // Reveal on scroll
       const io = new IntersectionObserver(
         (entries) => {
