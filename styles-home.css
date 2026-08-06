@@ -282,28 +282,31 @@ footer{background:var(--black); border-top:1px solid rgba(212,168,67,.18); paddi
 
 /* ============ ALIADOS ============ */
 .sponsors{background:var(--black); border-top:1px solid rgba(212,168,67,.14); padding:90px 0;}
-.sponsors-row{max-width:1400px; margin:0 auto; padding:0 26px; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; row-gap:50px;}
-.sponsor-item{position:relative; display:flex; align-items:center; justify-content:center; padding:0 28px;}
+.sponsors-row{max-width:1400px; margin:0 auto; padding:0 26px; display:flex; align-items:center; justify-content:center; flex-wrap:nowrap; overflow-x:auto; row-gap:50px; scrollbar-width:none;}
+.sponsors-row::-webkit-scrollbar{display:none;}
+.sponsor-item{position:relative; display:flex; align-items:center; justify-content:center; padding:0 18px; flex-shrink:0;}
 .sponsor-item::before{content:''; position:absolute; left:0; top:50%; transform:translateY(-50%); width:1px; height:76px; background:linear-gradient(180deg, transparent, rgba(212,168,67,.3), transparent);}
 .sponsor-item:first-child::before{display:none;}
-.sponsor-item img{height:80px; width:auto; display:block; opacity:.85; filter:saturate(.9); transition:opacity .3s ease, transform .3s ease, filter .3s ease;}
+.sponsor-item--tight{padding-left:6px;}
+.sponsor-item--tight::before{display:none;}
+.sponsor-item img{height:68px; width:auto; display:block; opacity:.85; filter:saturate(.9); transition:opacity .3s ease, transform .3s ease, filter .3s ease;}
 .sponsor-item:hover img{opacity:1; transform:translateY(-2px); filter:saturate(1);}
-.sponsor-item--brand img{height:104px;}
-.sponsor-item img.logo-cali{height:64px;}
+.sponsor-item--brand img{height:88px;}
+.sponsor-item img.logo-cali{height:54px;}
 @media(max-width:820px){
-  .sponsor-item{padding:0 20px;}
+  .sponsor-item{padding:0 14px;}
   .sponsor-item::before{height:56px;}
-  .sponsor-item img{height:52px;}
-  .sponsor-item--brand img{height:66px;}
-  .sponsor-item img.logo-cali{height:42px;}
+  .sponsor-item img{height:46px;}
+  .sponsor-item--brand img{height:58px;}
+  .sponsor-item img.logo-cali{height:36px;}
 }
 @media(max-width:560px){
   .sponsors-row{row-gap:34px;}
-  .sponsor-item{padding:0 18px;}
+  .sponsor-item{padding:0 12px;}
   .sponsor-item::before{display:none;}
-  .sponsor-item img{height:44px;}
-  .sponsor-item--brand img{height:54px;}
-  .sponsor-item img.logo-cali{height:36px;}
+  .sponsor-item img{height:38px;}
+  .sponsor-item--brand img{height:46px;}
+  .sponsor-item img.logo-cali{height:30px;}
 }
 
 /* ============ MODAL ============ */
