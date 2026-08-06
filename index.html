@@ -1,376 +1,776 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Billboard Salsa Music Week 2026 · Cali, Colombia</title>
-<meta name="description" content="Billboard Salsa Music Week. 15–19 de septiembre de 2026, Cali, Colombia. La salsa que hizo historia se encuentra con su futuro.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles-home.css">
-</head>
-<body>
-
-<!-- ============ NAV ============ -->
-<nav class="nav" id="nav">
-  <div class="nav-links">
-    <a href="#artistas">Artistas</a>
-    <a href="#agenda">Agenda</a>
-    <a href="#experiencias">Experiencias</a>
-    <a href="#concierto">Concierto</a>
-    <a href="#contacto">Contacto</a>
-  </div>
-  <div class="nav-right">
-    <a href="#entradas" class="btn btn-primary">Comprar concierto</a>
-    <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
-    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
-  </div>
-</nav>
-
-<!-- Mobile menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <div class="mm-top">
-    <span class="nav-logo"><img class="nav-bb" src="logos/billboard-mini.png" alt="Billboard.co"></span>
-    <button class="mm-close" id="mmClose" aria-label="Cerrar">×</button>
-  </div>
-  <div class="mm-links">
-    <a href="#artistas">Artistas</a>
-    <a href="#agenda">Agenda</a>
-    <a href="#experiencias">Experiencias</a>
-    <a href="#concierto">Concierto</a>
-    <a href="#contacto">Contacto</a>
-  </div>
-  <a href="#entradas" class="btn btn-primary mm-cta">Comprar concierto</a>
-  <a href="#entradas" class="btn btn-primary" style="margin-top:12px;">Comprar conferencias</a>
-</div>
-
-<!-- ============ HERO ============ -->
-<header class="hero" id="top">
-  <div class="hero-bg i-dancers"></div>
-  <div class="hero-veil"></div>
-  <div class="hero-inner">
-    <img class="hero-bb" src="logos/billboard-mini.png" alt="Billboard">
-    <h1 class="hero-logo"><img class="hero-swlogo" src="logos/hero-swlogo.png" alt="Salsa Music Week"></h1>
-    <div class="hero-meta">15 – 19 de septiembre · Cali, Colombia</div>
-    <p class="hero-line"><b>Por primera vez en la historia</b>, Cali, la capital mundial de la salsa, celebrará todo el legado en el evento más grande que se haya visto en la historia del género.</p>
-    <div class="hero-badge"><span class="dot"></span>Concierto de cierre · Estadio Pascual Guerrero</div>
-    <div class="countdown" id="countdown">
-      <div class="cd-item"><span class="cd-num" id="cd-d">--</span><span class="cd-label">Días</span></div>
-      <div class="cd-item"><span class="cd-num" id="cd-h">--</span><span class="cd-label">Horas</span></div>
-      <div class="cd-item"><span class="cd-num" id="cd-m">--</span><span class="cd-label">Min</span></div>
-      <div class="cd-item"><span class="cd-num" id="cd-s">--</span><span class="cd-label">Seg</span></div>
-    </div>
-    <div class="hero-btns">
-      <a href="#entradas" class="btn btn-primary">Comprar concierto</a>
-      <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
-    </div>
-  </div>
-</header>
-
-<!-- ============ ARTISTAS ============ -->
-<section class="blk" id="artistas">
-  <div class="wrap">
-    <div class="blk-head reveal">
-      <div class="eyebrow">Los artistas</div>
-      <h2 class="title">Las voces que han marcado generaciones se encuentran en Cali.</h2>
-    </div>
-    <div class="artist-grid reveal">
-      <div class="artist"><div class="artist-img i-ruben"></div></div>
-      <div class="artist"><div class="artist-img i-jerry"></div></div>
-      <div class="artist"><div class="artist-img i-guayacan"></div></div>
-      <div class="artist"><div class="artist-img i-tito"></div></div>
-      <div class="artist"><div class="artist-img i-lebron"></div></div>
-      <div class="artist"><div class="artist-img i-bobby"></div></div>
-      <div class="artist"><div class="artist-img i-oscar"></div></div>
-      <div class="artist"><div class="artist-img i-gianmarco"></div></div>
-      <div class="artist"><div class="artist-img i-kike"></div></div>
-      <div class="artist"><div class="artist-img i-norberto"></div></div>
-      <div class="artist"><div class="artist-img i-guaynaa"></div></div>
-      <div class="artist"><div class="artist-img i-henry"></div></div>
-    </div>
-    <div class="soon reveal">
-      <div class="soon-h">Y muchos más...</div>
-      <div class="soon-p">Próximos artistas por anunciar</div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ AGENDA ============ -->
-<section class="blk" id="agenda">
-  <div class="wrap">
-    <div class="blk-head reveal">
-      <div class="eyebrow">La agenda</div>
-      <h2 class="title">Cinco días. Una sola ciudad.</h2>
-      <p class="sub">Conferencias, showcases, baile, cultura y el gran concierto de cierre. Programación del miércoles 16 al sábado 19, sede por sede.</p>
-    </div>
-    <div class="ag2-wrap reveal">
-      <div class="ag2-scroll">
-        <table class="ag2-table">
-          <thead class="ag2-thead">
-            <tr>
-              <th class="sede">Sede / Programación</th>
-              <th>Mié 16</th><th>Jue 17</th><th>Vie 18</th><th class="sat">Sáb 19</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><div class="ag2-venue">Salón Madera</div><div class="ag2-loc">Centro Cultural de Cali</div></td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-              <td class="ag2-concert" rowspan="6">
-                <div class="cc-eyebrow">Sábado 19 · Noche de cierre</div>
-                <h3>Concierto Salsa Music Week by Billboard</h3>
-                <div class="cc-meta">Estadio Pascual Guerrero<br>6:00 PM → 3:00 AM</div>
-                <div class="cc-desc">El gran concierto de estrellas de la salsa. Las leyendas y estrellas del género en un solo escenario.</div>
-                <a href="#entradas" class="btn btn-primary">Comprar concierto</a>
-              </td>
-            </tr>
-            <tr>
-              <td><div class="ag2-venue">Plazoleta</div><div class="ag2-loc">Centro Cultural de Cali</div></td>
-              <td class="ag2-act">Brand Sessions</td><td class="ag2-act">Brand Sessions</td><td class="ag2-act">Brand Sessions</td>
-            </tr>
-            <tr>
-              <td><div class="ag2-venue">Pasillos</div><div class="ag2-loc">Centro Cultural de Cali</div></td>
-              <td class="ag2-act">Hall of Fame</td><td class="ag2-act">Hall of Fame</td><td class="ag2-act">Hall of Fame</td>
-            </tr>
-            <tr>
-              <td><div class="ag2-venue">Teatro Municipal</div><div class="ag2-loc">Conferencias</div></td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-            </tr>
-            <tr>
-              <td><div class="ag2-venue">Hotel Intercontinental</div><div class="ag2-loc">Conferencias</div></td>
-              <td class="ag2-act">Conferencias &amp; Paneles</td>
-              <td class="ag2-dash">—</td><td class="ag2-dash">—</td>
-            </tr>
-            <tr class="ag2-night">
-              <td><div class="ag2-time">6:00 PM · Cierre</div><div class="ag2-loc">Calle del Sabor</div></td>
-              <td class="ag2-act">Showcases &amp; Billboard Sessions</td>
-              <td class="ag2-act">Showcases &amp; Billboard Sessions</td>
-              <td class="ag2-act">Showcases &amp; Billboard Sessions</td>
-            </tr>
-          </tbody>
-        </table>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Billboard Salsa Music Week 2026 · Cali, Colombia</title>
+    <meta
+      name="description"
+      content="Billboard Salsa Music Week. 15–19 de septiembre de 2026, Cali, Colombia. La salsa que hizo historia se encuentra con su futuro."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Limelight&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles-home.css" />
+  </head>
+  <body>
+    <!-- ============ NAV ============ -->
+    <nav class="nav" id="nav">
+      <div class="nav-links">
+        <a href="#artistas">Artistas</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#experiencias">Experiencias</a>
+        <a href="#concierto">Concierto</a>
+        <a href="#contacto">Contacto</a>
       </div>
-    </div>
-    <div class="ag2-hint reveal">→ Desliza para ver todos los días</div>
-  </div>
-</section>
-
-<!-- ============ EXPERIENCIAS ============ -->
-<section class="blk" id="experiencias">
-  <div class="wrap">
-    <div class="blk-head reveal">
-      <div class="eyebrow">Experiencias</div>
-      <h2 class="title">Más que un festival.</h2>
-      <p class="sub">Una semana para escuchar, bailar, conectar y entender todo lo que mueve la salsa.</p>
-    </div>
-    <div class="exp-grid reveal">
-      <div class="exp"><div class="exp-img i-crowd"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Conferencias y Paneles</div><div class="exp-cat">Visión</div></div></div>
-      <div class="exp"><div class="exp-img i-teatro"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Teatro Municipal</div><div class="exp-cat">Comunidad y paneles</div></div></div>
-      <div class="exp"><div class="exp-img i-ccultural"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Centro Cultural</div><div class="exp-cat">Brand Sessions · Stands comerciales · Paneles</div></div></div>
-      <div class="exp"><div class="exp-img i-group"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Showcases</div><div class="exp-cat">Talento</div></div></div>
-      <div class="exp"><div class="exp-img i-piano"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Making the Hit Live</div><div class="exp-cat">Proceso creativo</div></div></div>
-      <div class="exp"><div class="exp-img i-congas"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Hall de la Fama</div><div class="exp-cat">Legado</div></div></div>
-      <div class="exp"><div class="exp-img i-ermita"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Pasaporte Salsero</div><div class="exp-cat">Ciudad viva</div></div></div>
-      <div class="exp"><div class="exp-img i-intercon"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Networking</div><div class="exp-cat">Conexiones</div></div></div>
-      <div class="exp"><div class="exp-img i-callesabor"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Billboard Sessions · Calle del Sabor</div><div class="exp-cat">Entretenimiento</div></div></div>
-      <div class="exp"><div class="exp-img i-barrio"></div><div class="exp-shade"></div><div class="exp-body"><div class="exp-name">Barrio Obrero</div><div class="exp-cat">Showcase</div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONCIERTO DE CIERRE ============ -->
-<section id="concierto">
-  <div class="cc-bg i-stadium"></div>
-  <div class="cc-veil"></div>
-  <div class="cc-inner reveal">
-    <img class="cc-concert-logo" src="logos/concierto-logo.png" alt="Concierto Salsa Music Week by Billboard">
-    <img class="cc-date-logo" src="logos/concierto-fecha.png" alt="19 de septiembre 2026">
-    <img class="cc-venue-logo" src="logos/concierto-sede.png" alt="Cali Colombia · Estadio Pascual Guerrero">
-    <p class="cc-line">Una noche. Grandes leyendas. Toda una ciudad cantando.</p>
-    <div class="cc-btns">
-      <a href="#entradas" class="btn btn-primary">Comprar concierto</a>
-      <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ENTRADAS ============ -->
-<section class="blk" id="entradas">
-  <div class="wrap">
-    <div class="blk-head reveal">
-      <div class="eyebrow">Entradas</div>
-      <h2 class="title">Vive Salsa Music Week.</h2>
-      <p class="sub">Elige cómo quieres ser parte de la semana que pondrá a Cali en el centro de la música latina.</p>
-    </div>
-    <div class="tk-grid tk-grid-2 reveal">
-      <div class="tk">
-        <div class="tk-name">Conferencias y Paneles</div>
-        <div class="tk-desc">Acceso a conferencias, paneles y showcases a lo largo de la semana.</div>
-        <div class="tk-price"><span>Desde</span>$200.000 COP</div>
+      <div class="nav-right">
+        <a href="https://web.tuboleta.com/images/Eventos/Salsa-Music-Week-2026/home.html" target="_blank" rel="noopener" class="btn btn-primary">Comprar concierto</a>
         <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
+        <button class="nav-burger" id="burger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <div class="tk hot">
-        <div class="tk-name">Concierto Salsa Music Week</div>
-        <div class="tk-desc">Acceso al gran concierto del sábado 19 en el Estadio Pascual Guerrero.</div>
-        <div class="tk-price"><span>Desde</span>$80.000</div>
-        <a href="#entradas" class="btn btn-primary">Comprar concierto</a>
-      </div>
-    </div>
-    <div class="tk-foot reveal">
-      <div class="tk-partner"><span>Boletería oficial</span><img src="logos/tuboleta.png" alt="Tuboleta"></div>
-    </div>
-  </div>
-</section>
+    </nav>
 
-<!-- ============ CONTACTO ============ -->
-<section class="blk" id="contacto">
-  <div class="wrap">
-    <div class="blk-head reveal">
-      <div class="eyebrow">Contacto</div>
-      <h2 class="title">Sé parte de la historia.</h2>
-      <p class="sub">Alianzas, prensa o preguntas. Déjanos tus datos y te contactamos.</p>
-    </div>
-    <div class="ct-grid reveal">
-      <div class="ct-form">
-        <div class="ct-row">
-          <input id="ct-nombre" class="ct-input" type="text" placeholder="Nombre completo">
-          <input id="ct-cedula" class="ct-input" type="text" placeholder="Cédula">
-        </div>
-        <div class="ct-row">
-          <input id="ct-correo" class="ct-input" type="email" placeholder="Correo electrónico">
-          <input id="ct-celular" class="ct-input" type="tel" placeholder="Celular">
-        </div>
-        <input id="ct-asunto" class="ct-input" type="text" placeholder="Asunto">
-        <button class="btn btn-primary ct-btn" id="ct-send">Enviar mensaje</button>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mm-top">
+        <span class="nav-logo"
+          ><img
+            class="nav-bb"
+            src="logos/billboard-mini.png"
+            alt="Billboard.co"
+        /></span>
+        <button class="mm-close" id="mmClose" aria-label="Cerrar">×</button>
       </div>
-      <aside class="ct-side">
-        <div>
-          <div class="ct-side-label">Síguenos</div>
-          <div class="ct-social">
-            <a href="https://www.instagram.com/billboard.colombia" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-            <a href="https://www.facebook.com/p/Billboard-Colombia-100063756152143/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 22v-8h2.7l.4-3.1H14V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.8V14h2.8v8z"/></svg></a>
-            <a href="https://www.tiktok.com/@billboard.colombia" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3v3.2a5.8 5.8 0 0 0 4 1.6V11a8.9 8.9 0 0 1-4-1v5.5A5.5 5.5 0 1 1 10.5 10v3.2a2.3 2.3 0 1 0 2.3 2.3V3z"/></svg></a>
+      <div class="mm-links">
+        <a href="#artistas">Artistas</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#experiencias">Experiencias</a>
+        <a href="#concierto">Concierto</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <a href="https://web.tuboleta.com/images/Eventos/Salsa-Music-Week-2026/home.html" target="_blank" rel="noopener" class="btn btn-primary mm-cta">Comprar concierto</a>
+      <a href="#entradas" class="btn btn-primary" style="margin-top: 12px"
+        >Comprar conferencias</a
+      >
+    </div>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="top">
+      <div class="hero-bg i-dancers"></div>
+      <div class="hero-veil"></div>
+      <div class="hero-inner">
+        <img class="hero-bb" src="logos/billboard-mini.png" alt="Billboard" />
+        <h1 class="hero-logo">
+          <img
+            class="hero-swlogo"
+            src="logos/hero-swlogo.png"
+            alt="Salsa Music Week"
+          />
+        </h1>
+        <div class="hero-meta">15 – 19 de septiembre · Cali, Colombia</div>
+        <p class="hero-line">
+          <b>Por primera vez en</b>, Cali, la capital mundial de la salsa,
+          celebrará todo el legado en el evento más grande que se haya visto en
+          la historia del género.
+        </p>
+        <div class="hero-badge">
+          <span class="dot"></span>Concierto de cierre · Estadio Pascual
+          Guerrero
+        </div>
+        <div class="countdown" id="countdown">
+          <div class="cd-item">
+            <span class="cd-num" id="cd-d">--</span
+            ><span class="cd-label">Días</span>
+          </div>
+          <div class="cd-item">
+            <span class="cd-num" id="cd-h">--</span
+            ><span class="cd-label">Horas</span>
+          </div>
+          <div class="cd-item">
+            <span class="cd-num" id="cd-m">--</span
+            ><span class="cd-label">Min</span>
+          </div>
+          <div class="cd-item">
+            <span class="cd-num" id="cd-s">--</span
+            ><span class="cd-label">Seg</span>
           </div>
         </div>
-        <div>
-          <div class="ct-side-label">Escríbenos</div>
-          <a class="ct-side-value" href="mailto:contacto@billboard.com.co">contacto@billboard.com.co</a>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ALIADOS ============ -->
-<section class="sponsors">
-  <div class="sponsors-row reveal">
-    <div class="sponsor-item sponsor-item--brand"><img src="logos/patrocinadores/billboard-salsa.png" alt="Billboard.co · Salsa Music Week"></div>
-    <div class="sponsor-item"><img src="logos/patrocinadores/escudo-cali.png" alt="Alcaldía de Santiago de Cali"></div>
-    <div class="sponsor-item"><img src="logos/patrocinadores/villalon.png" alt="Villalón Entretenimiento"></div>
-    <div class="sponsor-item"><img src="logos/patrocinadores/decibeles.png" alt="Decibeles"></div>
-    <div class="sponsor-item"><img src="logos/patrocinadores/breakfastlive.png" alt="Breakfast Live"></div>
-  </div>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer id="info">
-  <div class="wrap">
-    <div class="ft-top">
-      <div class="ft-brand">
-        <div class="fb-logo"><img class="ft-bb" src="logos/billboard-mini.png" alt="Billboard.co"></div>
-        <p>15–19 Septiembre 2026 · Cali, Colombia</p>
-        <div class="ft-social">
-          <a href="https://www.instagram.com/billboard.colombia" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-          <a href="https://www.facebook.com/p/Billboard-Colombia-100063756152143/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 22v-8h2.7l.4-3.1H14V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.8V14h2.8v8z"/></svg></a>
-          <a href="https://www.tiktok.com/@billboard.colombia" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3v3.2a5.8 5.8 0 0 0 4 1.6V11a8.9 8.9 0 0 1-4-1v5.5A5.5 5.5 0 1 1 10.5 10v3.2a2.3 2.3 0 1 0 2.3 2.3V3z"/></svg></a>
-          <a href="https://www.youtube.com/@BillboardCol1/" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2zM10 15V9l5 3z"/></svg></a>
+        <div class="hero-btns">
+          <a href="https://web.tuboleta.com/images/Eventos/Salsa-Music-Week-2026/home.html" target="_blank" rel="noopener" class="btn btn-primary">Comprar concierto</a>
+          <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
         </div>
       </div>
-      <div class="ft-links">
-        <div class="ft-col">
-          <a href="#artistas">Artistas</a>
-          <a href="#agenda">Agenda</a>
-          <a href="#info">Información</a>
+    </header>
+
+    <!-- ============ ARTISTAS ============ -->
+    <section class="blk" id="artistas">
+      <div class="wrap">
+        <div class="blk-head reveal">
+          <div class="eyebrow">Los artistas</div>
+          <h2 class="title">
+            Las voces que han marcado generaciones se encuentran en Cali.
+          </h2>
         </div>
-        <div class="ft-col">
-          <a href="#">Prensa</a>
-          <a href="#">Contacto</a>
-          <a href="#">Términos y condiciones</a>
+        <div class="artist-grid reveal">
+          <div class="artist"><div class="artist-img i-ruben"></div></div>
+          <div class="artist"><div class="artist-img i-jerry"></div></div>
+          <div class="artist"><div class="artist-img i-guayacan"></div></div>
+          <div class="artist"><div class="artist-img i-tito"></div></div>
+          <div class="artist"><div class="artist-img i-lebron"></div></div>
+          <div class="artist"><div class="artist-img i-bobby"></div></div>
+          <div class="artist"><div class="artist-img i-oscar"></div></div>
+          <div class="artist"><div class="artist-img i-gianmarco"></div></div>
+          <div class="artist"><div class="artist-img i-kike"></div></div>
+          <div class="artist"><div class="artist-img i-norberto"></div></div>
+          <div class="artist"><div class="artist-img i-guaynaa"></div></div>
+          <div class="artist"><div class="artist-img i-henry"></div></div>
+        </div>
+        <div class="soon reveal">
+          <div class="soon-h">Y muchos más...</div>
+          <div class="soon-p">Próximos artistas por anunciar</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AGENDA ============ -->
+    <section class="blk" id="agenda">
+      <div class="wrap">
+        <div class="blk-head reveal">
+          <div class="eyebrow">La agenda</div>
+          <h2 class="title">Cinco días. Una sola ciudad.</h2>
+          <p class="sub">
+            Conferencias, showcases, baile, cultura y el gran concierto de
+            cierre. Programación del miércoles 16 al sábado 19, sede por sede.
+          </p>
+        </div>
+        <div class="ag2-wrap reveal">
+          <div class="ag2-scroll">
+            <table class="ag2-table">
+              <thead class="ag2-thead">
+                <tr>
+                  <th class="sede">Sede / Programación</th>
+                  <th>Mié 16</th>
+                  <th>Jue 17</th>
+                  <th>Vie 18</th>
+                  <th class="sat">Sáb 19</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="ag2-venue">Centro Cultural</div>
+                    <div class="ag2-loc">Salón Madera</div>
+                  </td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                  <td class="ag2-concert" rowspan="6">
+                    <div class="cc-eyebrow">Sábado 19 · Noche de cierre</div>
+                    <h3>Concierto Salsa Music Week by Billboard</h3>
+                    <div class="cc-meta">
+                      Estadio Pascual Guerrero<br />6:00 PM → 3:00 AM
+                    </div>
+                    <div class="cc-desc">
+                      El gran concierto de estrellas de la salsa. Las leyendas y
+                      estrellas del género en un solo escenario.
+                    </div>
+                    <a href="https://web.tuboleta.com/images/Eventos/Salsa-Music-Week-2026/home.html" target="_blank" rel="noopener" class="btn btn-primary"
+                      >Comprar concierto</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ag2-venue">Centro Cultural</div>
+                    <div class="ag2-loc">Plazoleta</div>
+                  </td>
+                  <td class="ag2-act">Brand Sessions</td>
+                  <td class="ag2-act">Brand Sessions</td>
+                  <td class="ag2-act">Brand Sessions</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ag2-venue">Centro Cultural</div>
+                    <div class="ag2-loc">Pasillos</div>
+                  </td>
+                  <td class="ag2-act">Hall of Fame</td>
+                  <td class="ag2-act">Hall of Fame</td>
+                  <td class="ag2-act">Hall of Fame</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ag2-venue">Teatro Municipal</div>
+                    <div class="ag2-loc">Conferencias</div>
+                  </td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ag2-venue">Hotel Intercontinental</div>
+                    <div class="ag2-loc">Conferencias</div>
+                  </td>
+                  <td class="ag2-act">Conferencias &amp; Paneles</td>
+                  <td class="ag2-dash">—</td>
+                  <td class="ag2-dash">—</td>
+                </tr>
+                <tr class="ag2-night">
+                  <td>
+                    <div class="ag2-time">6:00 PM · Cierre</div>
+                    <div class="ag2-loc">Calle del Sabor</div>
+                  </td>
+                  <td class="ag2-act">Showcases &amp; Billboard Sessions</td>
+                  <td class="ag2-act">Showcases &amp; Billboard Sessions</td>
+                  <td class="ag2-act">Showcases &amp; Billboard Sessions</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="ag2-hint reveal">→ Desliza para ver todos los días</div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIAS ============ -->
+    <section class="blk" id="experiencias">
+      <div class="wrap">
+        <div class="blk-head reveal">
+          <div class="eyebrow">Experiencias</div>
+          <h2 class="title">Más que un festival.</h2>
+          <p class="sub">
+            Una semana para escuchar, bailar, conectar y entender todo lo que
+            mueve la salsa.
+          </p>
+        </div>
+        <div class="exp-grid reveal">
+          <div class="exp">
+            <div class="exp-img i-crowd"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Conferencias y Paneles</div>
+              <div class="exp-cat">Visión</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-teatro"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Teatro Municipal</div>
+              <div class="exp-cat">Comunidad y paneles</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-ccultural"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Centro Cultural</div>
+              <div class="exp-cat">
+                Brand Sessions · Stands comerciales · Paneles
+              </div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-group"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Showcases</div>
+              <div class="exp-cat">Talento</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-piano"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Making the Hit Live</div>
+              <div class="exp-cat">Proceso creativo</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-congas"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Hall de la Fama</div>
+              <div class="exp-cat">Legado</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-ermita"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Pasaporte Salsero</div>
+              <div class="exp-cat">Ciudad viva</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-intercon"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Networking</div>
+              <div class="exp-cat">Conexiones</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-callesabor"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Billboard Sessions · Calle del Sabor</div>
+              <div class="exp-cat">Entretenimiento</div>
+            </div>
+          </div>
+          <div class="exp">
+            <div class="exp-img i-barrio"></div>
+            <div class="exp-shade"></div>
+            <div class="exp-body">
+              <div class="exp-name">Barrio Obrero</div>
+              <div class="exp-cat">Showcase</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONCIERTO DE CIERRE ============ -->
+    <section id="concierto">
+      <div class="cc-bg i-stadium"></div>
+      <div class="cc-veil"></div>
+      <div class="cc-inner reveal">
+        <img
+          class="cc-concert-logo"
+          src="logos/concierto-logo.png"
+          alt="Concierto Salsa Music Week by Billboard"
+        />
+        <img
+          class="cc-date-logo"
+          src="logos/concierto-fecha.png"
+          alt="19 de septiembre 2026"
+        />
+        <img
+          class="cc-venue-logo"
+          src="logos/concierto-sede.png"
+          alt="Cali Colombia · Estadio Pascual Guerrero"
+        />
+        <p class="cc-line">
+          Una noche. Grandes leyendas. Toda una ciudad cantando.
+        </p>
+        <div class="cc-btns">
+          <a href="https://web.tuboleta.com/images/Eventos/Salsa-Music-Week-2026/home.html" target="_blank" rel="noopener" class="btn btn-primary">Comprar concierto</a>
+          <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ENTRADAS ============ -->
+    <section class="blk" id="entradas">
+      <div class="wrap">
+        <div class="blk-head reveal">
+          <div class="eyebrow">Entradas</div>
+          <h2 class="title">Vive Salsa Music Week.</h2>
+          <p class="sub">
+            Elige cómo quieres ser parte de la semana que pondrá a Cali en el
+            centro de la música latina.
+          </p>
+        </div>
+        <div class="tk-grid tk-grid-2 reveal">
+          <div class="tk">
+            <div class="tk-name">Conferencias y Paneles</div>
+            <div class="tk-desc">
+              Acceso a conferencias, paneles y showcases a lo largo de la
+              semana.
+            </div>
+            <div class="tk-price"><span>Desde</span>$200.000 COP</div>
+            <a href="#entradas" class="btn btn-primary">Comprar conferencias</a>
+          </div>
+          <div class="tk hot">
+            <div class="tk-name">Concierto Salsa Music Week</div>
+            <div class="tk-desc">
+              Acceso al gran concierto del sábado 19 en el Estadio Pascual
+              Guerrero.
+            </div>
+            <div class="tk-price"><span>Desde</span>$80.000</div>
+            <a href="https://web.tuboleta.com/images/Eventos/Salsa-Music-Week-2026/home.html" target="_blank" rel="noopener" class="btn btn-primary">Comprar concierto</a>
+          </div>
+        </div>
+        <div class="tk-foot reveal">
+          <div class="tk-partner">
+            <span>Boletería oficial</span
+            ><img src="logos/tuboleta.png" alt="Tuboleta" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="blk" id="contacto">
+      <div class="wrap">
+        <div class="blk-head reveal">
+          <div class="eyebrow">Contacto</div>
+          <h2 class="title">Sé parte de la historia.</h2>
+          <p class="sub">
+            Alianzas, prensa o preguntas. Déjanos tus datos y te contactamos.
+          </p>
+        </div>
+        <div class="ct-grid reveal">
+          <div class="ct-form">
+            <div class="ct-row">
+              <input
+                id="ct-nombre"
+                class="ct-input"
+                type="text"
+                placeholder="Nombre completo"
+              />
+              <input
+                id="ct-cedula"
+                class="ct-input"
+                type="text"
+                placeholder="Cédula"
+              />
+            </div>
+            <div class="ct-row">
+              <input
+                id="ct-correo"
+                class="ct-input"
+                type="email"
+                placeholder="Correo electrónico"
+              />
+              <input
+                id="ct-celular"
+                class="ct-input"
+                type="tel"
+                placeholder="Celular"
+              />
+            </div>
+            <input
+              id="ct-asunto"
+              class="ct-input"
+              type="text"
+              placeholder="Asunto"
+            />
+            <button class="btn btn-primary ct-btn" id="ct-send">
+              Enviar mensaje
+            </button>
+          </div>
+          <aside class="ct-side">
+            <div>
+              <div class="ct-side-label">Síguenos</div>
+              <div class="ct-social">
+                <a
+                  href="https://www.instagram.com/billboard.colombia"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Instagram"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle
+                      cx="17.5"
+                      cy="6.5"
+                      r="1"
+                      fill="currentColor"
+                      stroke="none"
+                    /></svg
+                ></a>
+                <a
+                  href="https://www.facebook.com/p/Billboard-Colombia-100063756152143/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Facebook"
+                  ><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M14 22v-8h2.7l.4-3.1H14V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.8V14h2.8v8z"
+                    /></svg
+                ></a>
+                <a
+                  href="https://www.tiktok.com/@billboard.colombia"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="TikTok"
+                  ><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M16 3v3.2a5.8 5.8 0 0 0 4 1.6V11a8.9 8.9 0 0 1-4-1v5.5A5.5 5.5 0 1 1 10.5 10v3.2a2.3 2.3 0 1 0 2.3 2.3V3z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+            <div>
+              <div class="ct-side-label">Escríbenos</div>
+              <a class="ct-side-value" href="mailto:contacto@billboard.com.co"
+                >contacto@billboard.com.co</a
+              >
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ALIADOS ============ -->
+    <section class="sponsors">
+      <div class="sponsors-row reveal">
+        <div class="sponsor-item sponsor-item--brand">
+          <img
+            src="logos/patrocinadores/billboard-salsa.png"
+            alt="Billboard.co · Salsa Music Week"
+          />
+        </div>
+        <div class="sponsor-item">
+          <img
+            src="logos/patrocinadores/escudo-cali.png"
+            alt="Alcaldía de Santiago de Cali"
+          />
+        </div>
+        <div class="sponsor-item">
+          <img
+            src="logos/patrocinadores/cali-es-donde-debes-estar.png"
+            alt="Cali es donde debes estar"
+          />
+        </div>
+        <div class="sponsor-item">
+          <img
+            src="logos/patrocinadores/villalon.png"
+            alt="Villalón Entretenimiento"
+          />
+        </div>
+        <div class="sponsor-item">
+          <img src="logos/patrocinadores/decibeles.png" alt="Decibeles" />
+        </div>
+        <div class="sponsor-item">
+          <img
+            src="logos/patrocinadores/breakfastlive.png"
+            alt="Breakfast Live"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="info">
+      <div class="wrap">
+        <div class="ft-top">
+          <div class="ft-brand">
+            <div class="fb-logo">
+              <img
+                class="ft-bb"
+                src="logos/billboard-mini.png"
+                alt="Billboard.co"
+              />
+            </div>
+            <p>15–19 Septiembre 2026 · Cali, Colombia</p>
+            <div class="ft-social">
+              <a
+                href="https://www.instagram.com/billboard.colombia"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.facebook.com/p/Billboard-Colombia-100063756152143/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M14 22v-8h2.7l.4-3.1H14V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.8V14h2.8v8z"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.tiktok.com/@billboard.colombia"
+                target="_blank"
+                rel="noopener"
+                aria-label="TikTok"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M16 3v3.2a5.8 5.8 0 0 0 4 1.6V11a8.9 8.9 0 0 1-4-1v5.5A5.5 5.5 0 1 1 10.5 10v3.2a2.3 2.3 0 1 0 2.3 2.3V3z"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.youtube.com/@BillboardCol1/"
+                target="_blank"
+                rel="noopener"
+                aria-label="YouTube"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2zM10 15V9l5 3z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="ft-links">
+            <div class="ft-col">
+              <a href="#artistas">Artistas</a>
+              <a href="#agenda">Agenda</a>
+              <a href="#info">Información</a>
+            </div>
+            <div class="ft-col">
+              <a href="#">Prensa</a>
+              <a href="#">Contacto</a>
+              <a href="#">Términos y condiciones</a>
+            </div>
+          </div>
+        </div>
+        <div class="ft-bottom">Billboard Salsa Music Week 2026.</div>
+        <div class="ft-legal">
+          Responsable: Billboard Colombia S.A.S &nbsp;·&nbsp; Nit: 901.915.955-4
+          &nbsp;·&nbsp; Pulep: WXP677
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ MODAL ============ -->
+    <div class="modal" id="modal">
+      <div class="modal-card">
+        <div class="modal-img" id="modalImg"></div>
+        <div class="modal-body">
+          <button class="modal-close" id="modalClose" aria-label="Cerrar">
+            ×
+          </button>
+          <div class="modal-cat" id="modalCat">Artista</div>
+          <div class="modal-name" id="modalName">Artista</div>
+          <p class="modal-desc" id="modalDesc">
+            Información por confirmar. Muy pronto anunciaremos los detalles de
+            este artista.
+          </p>
+          <div class="modal-facts">
+            <div>
+              <div class="mf-k" id="modalDay">Por anunciar</div>
+              <div class="mf-l">Día</div>
+            </div>
+            <div>
+              <div class="mf-k" id="modalVenue">Por anunciar</div>
+              <div class="mf-l">Escenario</div>
+            </div>
+          </div>
+          <a href="#agenda" class="btn btn-ghost" id="modalAgenda"
+            >Ver agenda</a
+          >
         </div>
       </div>
     </div>
-    <div class="ft-bottom">Billboard Salsa Music Week 2026.</div>
-    <div class="ft-legal">Responsable: Billboard Colombia S.A.S &nbsp;·&nbsp; Nit: 901.915.955-4 &nbsp;·&nbsp; Pulep: WXP677</div>
-  </div>
-</footer>
 
-<!-- ============ MODAL ============ -->
-<div class="modal" id="modal">
-  <div class="modal-card">
-    <div class="modal-img" id="modalImg"></div>
-    <div class="modal-body">
-      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
-      <div class="modal-cat" id="modalCat">Artista</div>
-      <div class="modal-name" id="modalName">Artista</div>
-      <p class="modal-desc" id="modalDesc">Información por confirmar. Muy pronto anunciaremos los detalles de este artista.</p>
-      <div class="modal-facts">
-        <div><div class="mf-k" id="modalDay">Por anunciar</div><div class="mf-l">Día</div></div>
-        <div><div class="mf-k" id="modalVenue">Por anunciar</div><div class="mf-l">Escenario</div></div>
-      </div>
-      <a href="#agenda" class="btn btn-ghost" id="modalAgenda">Ver agenda</a>
-    </div>
-  </div>
-</div>
+    <script>
+      // Nav scroll
+      const nav = document.getElementById("nav");
+      addEventListener(
+        "scroll",
+        () => nav.classList.toggle("scrolled", scrollY > 40),
+        { passive: true },
+      );
 
-<script>
-  // Nav scroll
-  const nav = document.getElementById('nav');
-  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), {passive:true});
+      // Mobile menu
+      const mm = document.getElementById("mobileMenu");
+      document.getElementById("burger").onclick = () =>
+        mm.classList.add("open");
+      document.getElementById("mmClose").onclick = () =>
+        mm.classList.remove("open");
+      mm.querySelectorAll("a").forEach(
+        (a) => (a.onclick = () => mm.classList.remove("open")),
+      );
 
-  // Mobile menu
-  const mm = document.getElementById('mobileMenu');
-  document.getElementById('burger').onclick = () => mm.classList.add('open');
-  document.getElementById('mmClose').onclick = () => mm.classList.remove('open');
-  mm.querySelectorAll('a').forEach(a => a.onclick = () => mm.classList.remove('open'));
+      // Modal (handlers)
+      const modal = document.getElementById("modal");
+      const closeModal = () => modal.classList.remove("open");
+      document.getElementById("modalClose").onclick = closeModal;
+      modal.onclick = (e) => {
+        if (e.target === modal) closeModal();
+      };
+      document.getElementById("modalAgenda").onclick = closeModal;
+      addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeModal();
+          mm.classList.remove("open");
+        }
+      });
 
-  // Modal (handlers)
-  const modal = document.getElementById('modal');
-  const closeModal = () => modal.classList.remove('open');
-  document.getElementById('modalClose').onclick = closeModal;
-  modal.onclick = e => { if (e.target === modal) closeModal(); };
-  document.getElementById('modalAgenda').onclick = closeModal;
-  addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); mm.classList.remove('open'); } });
+      // Countdown
+      const cdTarget = new Date("2026-09-15T00:00:00-05:00").getTime();
+      function cdTick() {
+        let d = cdTarget - Date.now();
+        if (d < 0) d = 0;
+        const days = Math.floor(d / 864e5),
+          hrs = Math.floor((d % 864e5) / 36e5),
+          min = Math.floor((d % 36e5) / 6e4),
+          sec = Math.floor((d % 6e4) / 1e3);
+        const set = (id, v) => {
+          const e = document.getElementById(id);
+          if (e) e.textContent = String(v).padStart(2, "0");
+        };
+        set("cd-d", days);
+        set("cd-h", hrs);
+        set("cd-m", min);
+        set("cd-s", sec);
+      }
+      cdTick();
+      setInterval(cdTick, 1000);
 
-  // Countdown
-  const cdTarget = new Date('2026-09-15T00:00:00-05:00').getTime();
-  function cdTick(){
-    let d = cdTarget - Date.now(); if(d<0) d=0;
-    const days=Math.floor(d/864e5), hrs=Math.floor(d%864e5/36e5), min=Math.floor(d%36e5/6e4), sec=Math.floor(d%6e4/1e3);
-    const set=(id,v)=>{const e=document.getElementById(id); if(e) e.textContent=String(v).padStart(2,'0');};
-    set('cd-d',days); set('cd-h',hrs); set('cd-m',min); set('cd-s',sec);
-  }
-  cdTick(); setInterval(cdTick,1000);
+      // Formulario de contacto -> mailto
+      const ctSend = document.getElementById("ct-send");
+      if (ctSend)
+        ctSend.onclick = () => {
+          const v = (id) => (document.getElementById(id)?.value || "").trim();
+          const nombre = v("ct-nombre"),
+            correo = v("ct-correo"),
+            cedula = v("ct-cedula"),
+            celular = v("ct-celular"),
+            asunto = v("ct-asunto");
+          const subject = encodeURIComponent(
+            asunto ? "Contacto SMW: " + asunto : "Contacto Salsa Music Week",
+          );
+          const body = encodeURIComponent(
+            "Nombre: " +
+              nombre +
+              "\nCorreo: " +
+              correo +
+              "\nCédula: " +
+              cedula +
+              "\nCelular: " +
+              celular +
+              "\n\nAsunto: " +
+              asunto,
+          );
+          window.location.href =
+            "mailto:contacto@billboard.com.co?subject=" +
+            subject +
+            "&body=" +
+            body;
+        };
 
-  // Formulario de contacto -> mailto
-  const ctSend=document.getElementById('ct-send');
-  if(ctSend) ctSend.onclick=()=>{
-    const v=id=>(document.getElementById(id)?.value||'').trim();
-    const nombre=v('ct-nombre'),correo=v('ct-correo'),cedula=v('ct-cedula'),celular=v('ct-celular'),asunto=v('ct-asunto');
-    const subject=encodeURIComponent(asunto?('Contacto SMW: '+asunto):'Contacto Salsa Music Week');
-    const body=encodeURIComponent('Nombre: '+nombre+'\nCorreo: '+correo+'\nCédula: '+cedula+'\nCelular: '+celular+'\n\nAsunto: '+asunto);
-    window.location.href='mailto:contacto@billboard.com.co?subject='+subject+'&body='+body;
-  };
-
-  // Reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
-</body>
+      // Reveal on scroll
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    </script>
+  </body>
 </html>

@@ -72,7 +72,7 @@ h2.title{font-family:var(--display); font-weight:800; font-size:clamp(32px,5.4vw
 .mm-top{display:flex; justify-content:space-between; align-items:center;}
 .mm-close{background:none; border:none; color:var(--cream-2); font-size:30px; cursor:pointer; line-height:1;}
 .mm-links{display:flex; flex-direction:column; gap:6px; margin:auto 0;}
-.mm-links a{font-family:var(--display); font-weight:800; font-size:40px; color:var(--cream-2); padding:8px 0; border-bottom:1px solid rgba(212,168,67,.12);}
+.mm-links a{font-family:var(--display); font-weight:800; font-size:40px; color:var(--cream-2); padding:8px 0; border-bottom:1px solid rgba(212,168,67,.12); text-transform:uppercase;}
 .mm-links a:active{color:var(--gold);}
 .mm-cta{margin-top:20px;}
 
