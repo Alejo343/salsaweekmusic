@@ -345,6 +345,20 @@ footer{background:var(--black); border-top:1px solid rgba(212,168,67,.18); paddi
   .hero-inner{padding-bottom:12vh;}
   .ft-links{gap:36px;}
 }
+/* Pantallas de poco alto (ej. laptops con escalado de Windows >100%): evita que
+   el logo del hero quede detrás del nav, compactando el bloque de contenido. */
+@media(max-height:820px) and (min-width:821px){
+  .hero-inner{padding-top:96px;}
+  .hero-bb{width:clamp(110px,12vw,165px); margin-bottom:12px;}
+  .hero-logo{margin:8px 0 2px;}
+  .hero-swlogo{width:clamp(240px,44vw,520px);}
+  .hero-meta{margin-top:14px;}
+  .hero-line{margin-top:10px;}
+  .hero-badge{margin-top:14px; padding:7px 14px;}
+  .countdown{margin-top:14px;}
+  .cd-item{padding:9px 14px;}
+  .hero-btns{margin-top:16px;}
+}
 @media(max-width:460px){
   .art-grid{grid-template-columns:1fr 1fr; gap:10px;}
 }
