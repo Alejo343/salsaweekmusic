@@ -16,6 +16,42 @@
       gtag("js", new Date());
       gtag("config", "G-0DTJKE7QHQ");
     </script>
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "1263635771277712");
+      fbq("track", "PageView");
+    </script>
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=1263635771277712&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
     <title>Billboard Salsa Music Week 2026 · Cali, Colombia</title>
     <meta
       name="description"
@@ -796,11 +832,15 @@
           }
         };
 
-      // GA4: eventos de clic en botones de compra
+      // GA4 + Meta Pixel: eventos de clic en botones de compra
       document.querySelectorAll('a[href*="tuboleta.com"]').forEach((a) => {
         a.addEventListener("click", () => {
           if (typeof gtag === "function")
             gtag("event", "click_comprar_concierto", {
+              link_url: a.href,
+            });
+          if (typeof fbq === "function")
+            fbq("trackCustom", "click_comprar_concierto", {
               link_url: a.href,
             });
         });
@@ -809,6 +849,10 @@
         a.addEventListener("click", () => {
           if (typeof gtag === "function")
             gtag("event", "click_comprar_conferencias", {
+              link_url: a.href,
+            });
+          if (typeof fbq === "function")
+            fbq("trackCustom", "click_comprar_conferencias", {
               link_url: a.href,
             });
         });
