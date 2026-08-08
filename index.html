@@ -887,6 +887,33 @@
         { threshold: 0.12 },
       );
       document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // Meta Pixel: scroll depth y tiempo en pagina (GA4 ya lo recopila via Enhanced measurement)
+      (function () {
+        const scrollThresholds = [25, 50, 75, 90];
+        const firedScroll = new Set();
+        function checkScroll() {
+          const docHeight =
+            document.documentElement.scrollHeight - window.innerHeight;
+          if (docHeight <= 0) return;
+          const pct = Math.round((window.scrollY / docHeight) * 100);
+          scrollThresholds.forEach((t) => {
+            if (pct >= t && !firedScroll.has(t)) {
+              firedScroll.add(t);
+              if (typeof fbq === "function")
+                fbq("trackCustom", "scroll_depth", { percent: t });
+            }
+          });
+        }
+        window.addEventListener("scroll", checkScroll, { passive: true });
+
+        [15, 30, 60].forEach((seconds) => {
+          setTimeout(() => {
+            if (typeof fbq === "function")
+              fbq("trackCustom", "time_on_page", { seconds: seconds });
+          }, seconds * 1000);
+        });
+      })();
     </script>
   </body>
 </html>

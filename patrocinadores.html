@@ -898,6 +898,30 @@ src="https://www.facebook.com/tr?id=1263635771277712&ev=PageView&noscript=1"
   document.getElementById('cookieClose').addEventListener('click', dismissCookieBanner);
   setTimeout(() => cookieBanner.classList.add('show'), 900);
 
+  // Meta Pixel: scroll depth y tiempo en pagina (GA4 ya lo recopila via Enhanced measurement)
+  (function () {
+    const scrollThresholds = [25, 50, 75, 90];
+    const firedScroll = new Set();
+    function checkScroll() {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (docHeight <= 0) return;
+      const pct = Math.round((window.scrollY / docHeight) * 100);
+      scrollThresholds.forEach((t) => {
+        if (pct >= t && !firedScroll.has(t)) {
+          firedScroll.add(t);
+          if (typeof fbq === 'function') fbq('trackCustom', 'scroll_depth', { percent: t });
+        }
+      });
+    }
+    window.addEventListener('scroll', checkScroll, { passive: true });
+
+    [15, 30, 60].forEach((seconds) => {
+      setTimeout(() => {
+        if (typeof fbq === 'function') fbq('trackCustom', 'time_on_page', { seconds: seconds });
+      }, seconds * 1000);
+    });
+  })();
+
   // Count-up animation for sponsor stats
   const countEls = document.querySelectorAll('.ss-num[data-count]');
   const countObserver = new IntersectionObserver((entries) => {
