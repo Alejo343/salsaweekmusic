@@ -50,11 +50,6 @@
     <link rel="stylesheet" href="styles-home.css?v=6" />
   </head>
   <body>
-    <!-- VENTA EN LINEA CERRADA (14 dic 2026). Los 4 botones de compra apuntan a #contacto.
-         Para reactivar la venta, reemplazar en los 4 <a data-cta="avisame"> el href por:
-         https://eventos.biotickets.com/ordertickets.asp?p=236&backurl=//eventos.biotickets.com/default.asp
-         (con target="_blank" rel="noopener") y el texto por "Comprar conferencias". -->
-
     <!-- ============ NAV ============ -->
     <nav class="nav" id="nav">
       <div class="nav-left">
@@ -69,7 +64,7 @@
         </div>
       </div>
       <div class="nav-right">
-        <a href="#contacto" class="btn btn-primary" data-cta="avisame">Avísame cuando salgan</a>
+        <a href="https://eventos.biotickets.com/ordertickets.asp?p=236&backurl=//eventos.biotickets.com/default.asp" target="_blank" rel="noopener" class="btn btn-primary">Comprar conferencias</a>
         <button class="nav-burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
       </div>
     </nav>
@@ -89,7 +84,7 @@
         <a href="#contacto">Contacto</a>
       </div>
       <div class="mm-ctas">
-        <a href="#contacto" class="btn btn-primary" data-cta="avisame">Avísame cuando salgan</a>
+        <a href="https://eventos.biotickets.com/ordertickets.asp?p=236&backurl=//eventos.biotickets.com/default.asp" target="_blank" rel="noopener" class="btn btn-primary">Comprar conferencias</a>
         <a href="#agenda" class="btn btn-ghost">Ver agenda</a>
       </div>
     </div>
@@ -113,7 +108,7 @@
             </div>
           </div>
           <div class="hero-btns">
-            <a href="#contacto" class="btn btn-primary" data-cta="avisame">Avísame cuando salgan</a>
+            <a href="https://eventos.biotickets.com/ordertickets.asp?p=236&backurl=//eventos.biotickets.com/default.asp" target="_blank" rel="noopener" class="btn btn-primary">Comprar conferencias</a>
             <a href="#agenda" class="btn btn-ghost">Ver agenda</a>
           </div>
         </div>
@@ -346,8 +341,7 @@
             <div class="tk-name">Conferencias y paneles</div>
             <div class="tk-desc">Acceso a Salsa Talks y a las Conversaciones con Billboard con artistas e industria musical.</div>
             <div class="tk-price"><span>Desde</span>$200.000 COP</div>
-            <p class="tk-note">La venta en línea no está disponible en este momento. Déjanos tus datos y te avisamos apenas abra.</p>
-            <a href="#contacto" class="btn btn-primary" data-cta="avisame">Avísame cuando salgan</a>
+            <a href="https://eventos.biotickets.com/ordertickets.asp?p=236&backurl=//eventos.biotickets.com/default.asp" target="_blank" rel="noopener" class="btn btn-primary">Comprar conferencias</a>
           </div>
         </div>
         <div class="tk-foot reveal">
@@ -552,12 +546,7 @@
         if (typeof gtag === "function") gtag("event", name, { link_url: a.href });
         if (typeof fbq === "function") fbq("trackCustom", name, { link_url: a.href });
       };
-      document.querySelectorAll('a[href*="biotickets.com"], a[data-cta="avisame"]').forEach((a) =>
-        a.addEventListener("click", () => {
-          track(a.dataset.cta === "avisame" ? "click_avisame_entradas" : "click_comprar_conferencias", a);
-          const as = document.getElementById("ct-asunto");
-          if (a.dataset.cta === "avisame" && as && !as.value) as.value = "Quiero entradas para las conferencias";
-        }));
+      document.querySelectorAll('a[href*="biotickets.com"]').forEach((a) => a.addEventListener("click", () => track("click_comprar_conferencias", a)));
 
       // Aparición al hacer scroll
       const io = new IntersectionObserver((entries) => {

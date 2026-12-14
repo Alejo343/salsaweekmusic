@@ -292,6 +292,3 @@ footer{background:var(--black); border-top:1px solid var(--line); padding:60px 0
 
 /* trampa anti-bots del formulario de contacto: invisible para personas */
 .ct-hp{position:absolute; left:-9999px; width:1px; height:1px; opacity:0; pointer-events:none;}
-
-/* aviso dentro de la tarjeta de entradas mientras la venta en linea esta cerrada */
-.tk-note{font-size:13px; font-weight:300; line-height:1.5; color:rgba(243,231,216,.6); margin:10px 0 2px;}
