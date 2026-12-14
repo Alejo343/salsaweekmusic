@@ -289,3 +289,6 @@ footer{background:var(--black); border-top:1px solid var(--line); padding:60px 0
   .reveal{opacity:1; transform:none; transition:none;}
   .hero-badge .dot{animation:none;}
 }
+
+/* trampa anti-bots del formulario de contacto: invisible para personas */
+.ct-hp{position:absolute; left:-9999px; width:1px; height:1px; opacity:0; pointer-events:none;}

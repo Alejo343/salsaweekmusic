@@ -360,20 +360,21 @@
           <p class="sub">Alianzas, prensa o preguntas. Déjanos tus datos y te contactamos.</p>
         </div>
         <div class="ct-grid reveal">
-          <div class="ct-form">
+          <form class="ct-form" id="ct-form" novalidate>
             <div class="ct-row">
-              <input id="ct-nombre" class="ct-input" type="text" placeholder="Nombre completo" autocomplete="name" />
-              <input id="ct-cedula" class="ct-input" type="text" placeholder="Cédula" inputmode="numeric" />
+              <input id="ct-nombre" name="nombre" class="ct-input" type="text" placeholder="Nombre completo" autocomplete="name" required />
+              <input id="ct-cedula" name="cedula" class="ct-input" type="text" placeholder="Cédula" inputmode="numeric" />
             </div>
             <div class="ct-row">
-              <input id="ct-correo" class="ct-input" type="email" placeholder="Correo electrónico" autocomplete="email" />
-              <input id="ct-celular" class="ct-input" type="tel" placeholder="Celular" autocomplete="tel" />
+              <input id="ct-correo" name="correo" class="ct-input" type="email" placeholder="Correo electrónico" autocomplete="email" required />
+              <input id="ct-celular" name="celular" class="ct-input" type="tel" placeholder="Celular" autocomplete="tel" />
             </div>
-            <input id="ct-asunto" class="ct-input" type="text" placeholder="Asunto" />
+            <input id="ct-asunto" name="asunto" class="ct-input" type="text" placeholder="Asunto" />
+            <input id="ct-web" name="web" class="ct-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <label class="ct-check"><input type="checkbox" id="ct-autoriza" /><span>Autorizo a Billboard Colombia S.A.S. a tratar mis datos personales para responder mi solicitud y enviarme información de Billboard Salsa Music Week, conforme a la Ley 1581 de 2012.</span></label>
-            <button class="btn btn-primary ct-btn" id="ct-send">Enviar mensaje</button>
-            <div class="ct-msg" id="ct-msg" role="status"></div>
-          </div>
+            <button class="btn btn-primary ct-btn" id="ct-send" type="submit">Enviar mensaje</button>
+            <div class="ct-msg" id="ct-msg" role="status" aria-live="polite"></div>
+          </form>
           <aside class="ct-side">
             <div>
               <div class="ct-side-label">Síguenos</div>
@@ -483,35 +484,52 @@
       // Formulario de contacto -> SubmitJSON -> correo
       const SUBMITJSON_ENDPOINT = "https://api.submitjson.com/v1/submit/jKez16x8g";
       const SUBMITJSON_API_KEY = "sjk_420c281aad974f4ebb8883bfd6e50214";
+      const ctForm = document.getElementById("ct-form");
       const ctSend = document.getElementById("ct-send");
       const ctMsg = document.getElementById("ct-msg");
-      if (ctSend)
-        ctSend.onclick = async () => {
-          const v = (id) => (document.getElementById(id)?.value || "").trim();
+      const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+      if (ctForm)
+        ctForm.addEventListener("submit", async (ev) => {
+          ev.preventDefault();
+          const g = (id) => document.getElementById(id);
+          const v = (id) => (g(id)?.value || "").trim();
           const nombre = v("ct-nombre"), correo = v("ct-correo"), cedula = v("ct-cedula"), celular = v("ct-celular"), asunto = v("ct-asunto");
-          const autoriza = document.getElementById("ct-autoriza").checked;
-          if (!nombre || !correo) { ctMsg.textContent = "Por favor completa al menos tu nombre y correo."; ctMsg.className = "ct-msg error"; return; }
-          if (!autoriza) { ctMsg.textContent = "Para enviar tu mensaje necesitamos tu autorización de tratamiento de datos."; ctMsg.className = "ct-msg error"; return; }
+          const autoriza = g("ct-autoriza").checked;
+          const falla = (texto, campo) => {
+            ctMsg.textContent = texto; ctMsg.className = "ct-msg error";
+            if (campo) { campo.focus(); campo.scrollIntoView({ block: "center", behavior: "smooth" }); }
+          };
+          if (v("ct-web")) return; // trampa anti-bots: un humano nunca lo llena
+          if (!nombre) return falla("Por favor escribe tu nombre.", g("ct-nombre"));
+          if (!correo) return falla("Por favor escribe tu correo.", g("ct-correo"));
+          if (!EMAIL_RE.test(correo)) return falla("Ese correo no parece válido. Revísalo, por favor.", g("ct-correo"));
+          if (celular && celular.replace(/\D/g, "").length < 7) return falla("Ese celular no parece válido.", g("ct-celular"));
+          if (!autoriza) return falla("Para enviar tu mensaje necesitamos tu autorización de tratamiento de datos.", g("ct-autoriza"));
           const originalText = ctSend.textContent;
           ctSend.disabled = true; ctSend.textContent = "Enviando…"; ctMsg.textContent = ""; ctMsg.className = "ct-msg";
           try {
+            const ctrl = new AbortController();
+            const corte = setTimeout(() => ctrl.abort(), 15000);
             const res = await fetch(SUBMITJSON_ENDPOINT, {
               method: "POST",
               headers: { "Content-Type": "application/json", "X-API-Key": SUBMITJSON_API_KEY },
-              body: JSON.stringify({ data: { nombre, correo, cedula, celular, asunto, autoriza_datos: "Sí", fecha_autorizacion: new Date().toISOString() } }),
+              body: JSON.stringify({ data: { nombre, correo, cedula, celular, asunto, autoriza_datos: "Sí", fecha_autorizacion: new Date().toISOString(), origen: "salsamusicweek.billboard.com.co" } }),
+              signal: ctrl.signal,
             });
+            clearTimeout(corte);
             if (!res.ok) throw new Error("submitjson error " + res.status);
             ctMsg.textContent = "¡Mensaje enviado! Te contactaremos pronto.";
             ctMsg.className = "ct-msg success";
-            ["ct-nombre", "ct-cedula", "ct-correo", "ct-celular", "ct-asunto"].forEach((id) => (document.getElementById(id).value = ""));
-            document.getElementById("ct-autoriza").checked = false;
+            ctForm.reset();
+            if (window.gtag) gtag("event", "generate_lead", { form: "contacto" });
+            if (window.fbq) fbq("track", "Lead");
           } catch (err) {
             ctMsg.textContent = "Ocurrió un error al enviar. Escríbenos directo a contacto@billboard.com.co";
             ctMsg.className = "ct-msg error";
           } finally {
             ctSend.disabled = false; ctSend.textContent = originalText;
           }
-        };
+        });
 
       // GA4 + Meta Pixel: clics en botones de compra
       const track = (name, a) => {
