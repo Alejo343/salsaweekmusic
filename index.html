@@ -513,7 +513,17 @@
             const res = await fetch(SUBMITJSON_ENDPOINT, {
               method: "POST",
               headers: { "Content-Type": "application/json", "X-API-Key": SUBMITJSON_API_KEY },
-              body: JSON.stringify({ data: { nombre, correo, cedula, celular, asunto, autoriza_datos: "Sí", fecha_autorizacion: new Date().toISOString(), origen: "salsamusicweek.billboard.com.co" } }),
+              body: JSON.stringify({
+                data: { nombre, correo, cedula, celular, asunto, autoriza_datos: "Sí", fecha_autorizacion: new Date().toISOString(), origen: "salsamusicweek.billboard.com.co" },
+                // Nota: el asunto del correo lo manda la configuracion del endpoint en
+                // el panel de SubmitJSON ("My First Endpoint"), que le gana a emailSubject
+                // en el plan actual. Se deja puesto por si se habilita mas adelante.
+                options: {
+                  emailSubject: ("Salsa Music Week · " + nombre + (asunto ? " · " + asunto : "")).slice(0, 120),
+                  emailReplyTo: correo,
+                  submissionFormat: "pretty",
+                },
+              }),
               signal: ctrl.signal,
             });
             clearTimeout(corte);
