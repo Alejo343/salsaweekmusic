@@ -47,7 +47,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Limelight&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="preload" href="fonts/BROADW.TTF" as="font" type="font/ttf" crossorigin />
-    <link rel="stylesheet" href="styles-home.css?v=8" />
+    <link rel="stylesheet" href="styles-home.css?v=9" />
   </head>
   <body>
     <!-- VENTA EN LINEA CERRADA (14 dic 2026): BioTickets no tiene funciones cargadas.
@@ -62,8 +62,8 @@
         <a href="#top" aria-label="Inicio"><img class="nav-bb" src="logos/billboard-mini.png" alt="Billboard Colombia" /></a>
         <div class="nav-links">
           <a href="#experiencias">Experiencias</a>
-          <a href="#agenda">Agenda</a>
           <a href="#artistas">Artistas</a>
+          <a href="#agenda">Agenda</a>
           <a href="#sedes">Sedes</a>
           <a href="#entradas">Entradas</a>
           <a href="#contacto">Contacto</a>
@@ -83,8 +83,8 @@
       </div>
       <div class="mm-links">
         <a href="#experiencias">Experiencias</a>
-        <a href="#agenda">Agenda</a>
         <a href="#artistas">Artistas</a>
+        <a href="#agenda">Agenda</a>
         <a href="#sedes">Sedes</a>
         <a href="#entradas">Entradas</a>
         <a href="#contacto">Contacto</a>
@@ -214,6 +214,57 @@
       </div>
     </section>
 
+    <!-- ============ ARTISTAS ============ -->
+    <section class="blk" id="artistas">
+      <div class="wrap">
+        <div class="blk-head reveal">
+          <div class="eyebrow">Los artistas</div>
+          <h2 class="title">Las voces que han marcado generaciones se encuentran en Cali.</h2>
+        </div>
+        <div class="artist-grid reveal">
+          <div class="artist"><img src="images/artistas/los-van-van.webp" alt="Los Van Van de Cuba" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/alfredo-de-la-fe.webp" alt="Alfredo de la Fé" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/tito-nieves.webp" alt="Tito Nieves" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/bobby-cruz.webp" alt="Bobby Cruz" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/oscar-dleon.webp" alt="Oscar D'León" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/jorge-celedon.webp" alt="Jorge Celedón" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/guayacan-orquesta.webp" alt="Guayacán Orquesta" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/fruko.webp" alt="Fruko" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/christian-alicea.webp" alt="Christian Alicea" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/daniela-darcourt.webp" alt="Daniela Darcourt" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/guaynaa.webp" alt="Guaynaa" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/henry-fiol.webp" alt="Henry Fiol" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/orquesta-la-palabra.webp" alt="Orquesta La Palabra" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/maia.webp" alt="Maía" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/manuel-medrano.webp" alt="Manuel Medrano" loading="lazy" /></div>
+          <div class="artist"><img src="images/artistas/cali-flow.webp" alt="Cali Flow" loading="lazy" /></div>
+        </div>
+        <div class="ind reveal">
+          <div class="ind-head">
+            <div class="eyebrow">Industria musical</div>
+            <p class="ind-sub">Líderes, ejecutivos y referentes que también hacen parte de Salsa Music Week.</p>
+          </div>
+          <ul class="ind-grid">
+            <li class="ind-item"><div class="ind-name">Álvaro Osorio</div><div class="ind-co">GO FAR</div></li>
+            <li class="ind-item"><div class="ind-name">Pablo Belalcázar</div><div class="ind-co">ONErpm</div></li>
+            <li class="ind-item"><div class="ind-name">Gonzalo Villalón</div><div class="ind-co">Villalón Group</div></li>
+            <li class="ind-item"><div class="ind-name">Germán Gómez</div><div class="ind-co">Tu Boleta</div></li>
+            <li class="ind-item"><div class="ind-name">Daniel Suárez</div><div class="ind-co">The Orchard</div></li>
+            <li class="ind-item"><div class="ind-name">Susana Cifuentes</div><div class="ind-co">Believe</div></li>
+            <li class="ind-item"><div class="ind-name">Rafael Araujo Gámez</div></li>
+            <li class="ind-item"><div class="ind-name">Miguel Yusti</div></li>
+            <li class="ind-item"><div class="ind-name">Steven Palacios</div><div class="ind-co">Disetti</div></li>
+            <li class="ind-item"><div class="ind-name">Carlos Molina</div><div class="ind-co">Museo de la Salsa</div></li>
+            <li class="ind-item"><div class="ind-name">J. Quintero</div></li>
+          </ul>
+        </div>
+        <div class="soon reveal">
+          <div class="soon-h">Y muchos más...</div>
+          <div class="soon-p">Próximos invitados por anunciar</div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ AGENDA ============ -->
     <section class="blk" id="agenda">
       <div class="wrap">
@@ -291,57 +342,6 @@
           </div>
         </div>
         <p class="agenda-note reveal">Programación sujeta a cambios. Horarios y nombres por sala se confirman en la semana del evento.</p>
-      </div>
-    </section>
-
-    <!-- ============ ARTISTAS ============ -->
-    <section class="blk" id="artistas">
-      <div class="wrap">
-        <div class="blk-head reveal">
-          <div class="eyebrow">Los artistas</div>
-          <h2 class="title">Las voces que han marcado generaciones se encuentran en Cali.</h2>
-        </div>
-        <div class="artist-grid reveal">
-          <div class="artist"><img src="images/artistas/los-van-van.webp" alt="Los Van Van de Cuba" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/alfredo-de-la-fe.webp" alt="Alfredo de la Fé" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/tito-nieves.webp" alt="Tito Nieves" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/bobby-cruz.webp" alt="Bobby Cruz" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/oscar-dleon.webp" alt="Oscar D'León" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/jorge-celedon.webp" alt="Jorge Celedón" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/guayacan-orquesta.webp" alt="Guayacán Orquesta" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/fruko.webp" alt="Fruko" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/christian-alicea.webp" alt="Christian Alicea" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/daniela-darcourt.webp" alt="Daniela Darcourt" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/guaynaa.webp" alt="Guaynaa" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/henry-fiol.webp" alt="Henry Fiol" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/orquesta-la-palabra.webp" alt="Orquesta La Palabra" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/maia.webp" alt="Maía" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/manuel-medrano.webp" alt="Manuel Medrano" loading="lazy" /></div>
-          <div class="artist"><img src="images/artistas/cali-flow.webp" alt="Cali Flow" loading="lazy" /></div>
-        </div>
-        <div class="ind reveal">
-          <div class="ind-head">
-            <div class="eyebrow">Industria musical</div>
-            <p class="ind-sub">Líderes, ejecutivos y referentes que también hacen parte de Salsa Music Week.</p>
-          </div>
-          <ul class="ind-grid">
-            <li class="ind-item"><div class="ind-name">Álvaro Osorio</div><div class="ind-co">GO FAR</div></li>
-            <li class="ind-item"><div class="ind-name">Pablo Belalcázar</div><div class="ind-co">ONErpm</div></li>
-            <li class="ind-item"><div class="ind-name">Gonzalo Villalón</div><div class="ind-co">Villalón Group</div></li>
-            <li class="ind-item"><div class="ind-name">Germán Gómez</div><div class="ind-co">Tu Boleta</div></li>
-            <li class="ind-item"><div class="ind-name">Daniel Suárez</div><div class="ind-co">The Orchard</div></li>
-            <li class="ind-item"><div class="ind-name">Susana Cifuentes</div><div class="ind-co">Believe</div></li>
-            <li class="ind-item"><div class="ind-name">Rafael Araujo Gámez</div></li>
-            <li class="ind-item"><div class="ind-name">Miguel Yusti</div></li>
-            <li class="ind-item"><div class="ind-name">Steven Palacios</div><div class="ind-co">Disetti</div></li>
-            <li class="ind-item"><div class="ind-name">Carlos Molina</div><div class="ind-co">Museo de la Salsa</div></li>
-            <li class="ind-item"><div class="ind-name">J. Quintero</div></li>
-          </ul>
-        </div>
-        <div class="soon reveal">
-          <div class="soon-h">Y muchos más...</div>
-          <div class="soon-p">Próximos invitados por anunciar</div>
-        </div>
       </div>
     </section>
 
@@ -466,8 +466,8 @@
           <div class="ft-links">
             <div class="ft-col">
               <a href="#experiencias">Experiencias</a>
-              <a href="#agenda">Agenda</a>
               <a href="#artistas">Artistas</a>
+              <a href="#agenda">Agenda</a>
             </div>
             <div class="ft-col">
               <a href="#sedes">Sedes</a>

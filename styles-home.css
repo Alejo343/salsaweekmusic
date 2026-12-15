@@ -104,7 +104,7 @@ section.blk{padding:clamp(76px,10vw,130px) 0; position:relative;}
 .exp-meta{font-family:var(--label); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:10.5px; color:var(--gold-light); margin-top:14px; padding-top:12px; border-top:1px solid rgba(212,168,67,.25);}
 
 /* ============ AGENDA ============ */
-#agenda{background:linear-gradient(180deg, var(--black), var(--black-2));}
+#agenda{background:var(--black-2);}
 .days{border-top:1px solid var(--line);}
 .day{display:grid; grid-template-columns:170px 1fr 1.25fr; gap:36px; padding:36px 10px; border-bottom:1px solid var(--line); align-items:start; transition:background .3s;}
 .day:hover{background:rgba(212,168,67,.025);}
@@ -130,7 +130,7 @@ section.blk{padding:clamp(76px,10vw,130px) 0; position:relative;}
 .agenda-note{font-family:var(--label); font-size:11px; letter-spacing:.06em; color:rgba(233,206,143,.5); margin-top:22px;}
 
 /* ============ ARTISTAS ============ */
-#artistas{background:var(--black-2);}
+#artistas{background:linear-gradient(180deg, var(--black), var(--black-2));}
 .artist-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px;}
 .artist{position:relative; aspect-ratio:680/850; border-radius:12px; overflow:hidden; box-shadow:0 16px 40px rgba(0,0,0,.45); transition:transform .35s, box-shadow .35s;}
 .artist:hover{transform:translateY(-6px); box-shadow:0 26px 60px rgba(0,0,0,.6);}
